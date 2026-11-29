@@ -21,4 +21,5 @@ require (
 // https://github.com/muesli/markscribe/pull/103 (gesellix/markscribe)
 // + https://github.com/gesellix/markscribe/pull/23 (stargazerCount, fine-grained PAT)
 // + https://github.com/gesellix/markscribe/pull/24 (null fields keep previous value)
-replace github.com/muesli/markscribe v0.6.1-0.20230418075415-d838b6e71dc6 => github.com/jkroepke/markscribe v0.0.0-20261129153203-d84a7fe063f0
+// + https://github.com/gesellix/markscribe/pull/25 (-username flag, for the workflow token)
+replace github.com/muesli/markscribe v0.6.1-0.20230418075415-d838b6e71dc6 => github.com/jkroepke/markscribe v0.0.0-20261129154415-958b10ad5ad5
