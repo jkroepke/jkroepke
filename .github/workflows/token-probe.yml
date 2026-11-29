@@ -34,3 +34,12 @@ jobs:
           probe pullRequests -f query='query($u:String!){user(login:$u){pullRequests(first:3,orderBy:{field:CREATED_AT,direction:DESC}){nodes{title,repository{nameWithOwner,stargazerCount}}}}}' -f u=jkroepke
           probe repo -f query='{repository(owner:"jkroepke",name:"helm-secrets"){stargazerCount,releases(last:1){nodes{tagName}}}}'
           probe grafanaRelease -f query='{repository(owner:"grafana",name:"loki"){description,releases(first:1){nodes{tagName}}}}'
+      - name: Stats card with workflow token
+        uses: readme-tools/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=false&theme=tokyonight
+          path: profile/stats.svg
+          token: ${{ github.token }}
+      - name: Show card
+        run: grep -o '<text[^>]*>[^<]*</text>' profile/stats.svg | sed 's/<[^>]*>//g' | head -20
