@@ -42,4 +42,4 @@ jobs:
           path: profile/stats.svg
           token: ${{ github.token }}
       - name: Show card
-        run: grep -o '<text[^>]*>[^<]*</text>' profile/stats.svg | sed 's/<[^>]*>//g' | head -20
+        run: grep -iE 'data-testid|went wrong|error' profile/stats.svg | sed 's/^ *//' | cut -c1-200
