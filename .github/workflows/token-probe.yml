@@ -1,0 +1,36 @@
+# Temporary: checks which markscribe queries the workflow token can run.
+name: Token probe
+on:
+  pull_request:
+    paths:
+      - .github/workflows/token-probe.yml
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Probe queries
+        run: |
+          set -u
+          probe() {
+            name=$1; shift
+            echo "::group::$name"
+            if out=$(gh api graphql "$@" 2>&1); then echo "OK   $name"; else echo "FAIL $name"; fi
+            echo "$out" | head -c 1500; echo
+            echo "::endgroup::"
+          }
+          to=$(date -u +%Y-%m-%dT%H:%M:%SZ); from=$(date -u -d '6 months ago' +%Y-%m-%dT%H:%M:%SZ)
+          probe viewer -f query='{viewer{login}}'
+          probe contributions -f query='query($u:String!,$f:DateTime!,$t:DateTime!){user(login:$u){contributionsCollection(from:$f,to:$t){commitContributionsByRepository(maxRepositories:100){repository{nameWithOwner,isPrivate}}}}}' -f u=jkroepke -f f="$from" -f t="$to" --jq '[.data.user.contributionsCollection.commitContributionsByRepository[].repository.nameWithOwner] | {count: length, grafana: map(select(startswith("grafana/")))}'
+          probe sponsors -f query='query($u:String!){user(login:$u){sponsorshipsAsMaintainer(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount,edges{node{createdAt,sponsorEntity{__typename,...on User{login},...on Organization{login}}}}}}}' -f u=jkroepke
+          probe followers -f query='query($u:String!){user(login:$u){followers(first:5){totalCount,nodes{login}}}}' -f u=jkroepke
+          probe stars -f query='query($u:String!){user(login:$u){starredRepositories(first:3,orderBy:{field:STARRED_AT,direction:DESC}){edges{starredAt,node{nameWithOwner,stargazerCount}}}}}' -f u=jkroepke
+          probe pullRequests -f query='query($u:String!){user(login:$u){pullRequests(first:3,orderBy:{field:CREATED_AT,direction:DESC}){nodes{title,repository{nameWithOwner,stargazerCount}}}}}' -f u=jkroepke
+          probe repo -f query='{repository(owner:"jkroepke",name:"helm-secrets"){stargazerCount,releases(last:1){nodes{tagName}}}}'
+          probe grafanaRelease -f query='{repository(owner:"grafana",name:"loki"){description,releases(first:1){nodes{tagName}}}}'
