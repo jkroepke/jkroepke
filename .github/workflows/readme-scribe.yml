@@ -16,7 +16,7 @@ jobs:
   markscribe:
     runs-on: ubuntu-26.04
     permissions:
-      contents: write # Commit changes
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -48,78 +48,30 @@ jobs:
           path: profile/stats.svg
           token: ${{ github.token }}
 
+      # Pushes with the DEPLOY_KEY deploy key, which is a bypass actor of
+      # the main ruleset. The workflow token can't bypass rulesets on a
+      # personal repository.
       - name: Commit changes
         if: github.event_name != 'pull_request'
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
           GITHUB_REF_NAME: ${{ github.ref_name }}
         #language=bash
         run: |
           set -euo pipefail
 
-          DELETED_FILES=$(git diff --diff-filter=D --name-only HEAD)
-          MODIFIED_FILES=$(git diff --diff-filter=ACM --name-only HEAD)
-
-          if [ -z "$DELETED_FILES" ] && [ -z "$MODIFIED_FILES" ]; then
+          git add --update
+          if git diff --cached --quiet; then
             echo "No files added, modified, or deleted. Skipping."
             exit 0
           fi
 
-          FILE_CHANGES_JSON_FILE=$(mktemp)
-          JSON_PAYLOAD_FILE=$(mktemp)
-          RESPONSE_FILE=$(mktemp)
-          trap 'rm -f "$FILE_CHANGES_JSON_FILE" "$JSON_PAYLOAD_FILE" "$RESPONSE_FILE"' EXIT
+          KEY_FILE=$(mktemp)
+          trap 'rm -f "$KEY_FILE"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" > "$KEY_FILE"
+          export GIT_SSH_COMMAND="ssh -i $KEY_FILE -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
 
-          echo '{ "deletions": [], "additions": [] }' > "$FILE_CHANGES_JSON_FILE"
-
-          for file in $DELETED_FILES; do
-            jq --arg path "$file" '.deletions += [{"path": $path}]' "$FILE_CHANGES_JSON_FILE" > "$FILE_CHANGES_JSON_FILE.tmp"
-            mv "$FILE_CHANGES_JSON_FILE.tmp" "$FILE_CHANGES_JSON_FILE"
-          done
-
-          for file in $MODIFIED_FILES; do
-            TMP_CONTENT_FILE=$(mktemp)
-            base64 -w 0 <"$file" > "$TMP_CONTENT_FILE"
-
-            jq --arg path "$file" --rawfile content "$TMP_CONTENT_FILE" \
-              '.additions += [{"path": $path, "contents": $content}]' "$FILE_CHANGES_JSON_FILE" > "$FILE_CHANGES_JSON_FILE.tmp"
-
-            mv "$FILE_CHANGES_JSON_FILE.tmp" "$FILE_CHANGES_JSON_FILE"
-            rm "$TMP_CONTENT_FILE"
-          done
-
-          jq -n --arg repo "$GITHUB_REPOSITORY" \
-                --arg branch "$GITHUB_REF_NAME" \
-                --arg message "Update profile [skip ci]" \
-                --arg expectedOid "$GITHUB_SHA" \
-                --slurpfile fileChanges "$FILE_CHANGES_JSON_FILE" \
-                '{
-                  query: "mutation ($input: CreateCommitOnBranchInput!) {
-                    createCommitOnBranch(input: $input) {
-                      commit {
-                        url
-                      }
-                    }
-                  }",
-                  variables: {
-                    input: {
-                      branch: {
-                        repositoryNameWithOwner: $repo,
-                        branchName: $branch
-                      },
-                      message: { headline: $message },
-                      fileChanges: $fileChanges[0],
-                      expectedHeadOid: $expectedOid
-                    }
-                  }
-                }' > "$JSON_PAYLOAD_FILE"
-
-          curl https://api.github.com/graphql \
-            --fail-with-body \
-            --silent \
-            --show-error \
-            -H "Authorization: Bearer $GITHUB_TOKEN" \
-            --data "@$JSON_PAYLOAD_FILE" \
-            > "$RESPONSE_FILE"
-
-          jq -e 'if .errors then error(.errors | tostring) else .data.createCommitOnBranch.commit.url end' "$RESPONSE_FILE"
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit --message 'Update profile [skip ci]'
+          git push "git@github.com:${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/${GITHUB_REF_NAME}"
