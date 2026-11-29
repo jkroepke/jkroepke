@@ -9,77 +9,73 @@ In my free time, I'm going to support and maintain opensource projects. I have a
 I like the challenge of code somewhat in a programming language without knowing how to do it exactly correctly. That's one of the reasons why my projects are written in different languages.
 
 #### 🌱 My current projects
-- [⭐️ 2034 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 522 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
-- [⭐️ 84 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
-- [⭐️ 182 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
+- [⭐️ 2045 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
+- [⭐️ 531 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
+- [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
-- [⭐️ 12 - jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Helm charts used for my [homelab](https://github.com/jkroepke/homelab) projects.
+- [⭐️ 13 - jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Helm charts used for my [homelab](https://github.com/jkroepke/homelab) projects.
 
 #### ❤️ Sponsors
 
-- [konstantin-kelemen (Konstanin Kelemen)](https://github.com/konstantin-kelemen)
 - [numberly (Numberly)](https://github.com/numberly)
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (today)
-- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (1 day ago)
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - Prometheus exporter for Windows machines (1 day ago)
-- [ipitio/backage](https://github.com/ipitio/backage) - Endpoint behind badges for GitHub Packages (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
-- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (1 day ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (4 days ago)
-- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (1 week ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (today)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (2 days ago)
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks (3 days ago)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (4 days ago)
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (4 days ago)
+- [prometheus/client_golang](https://github.com/prometheus/client_golang) - Prometheus instrumentation library for Go applications (4 days ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 week ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-fastly-exporter-0.15.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-fastly-exporter-0.15.0), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([44.178.5](https://github.com/renovatebot/renovate/releases/tag/44.178.5), today) - Home of the Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.112](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.112), today) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.0-2d9b4c9a-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.0-2d9b4c9a-nightly), today) - Release engineering, simplified
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.83](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.83), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.117](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.117), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v0.5.2](https://github.com/jkroepke/access-log-exporter/releases/tag/v0.5.2), 1 day ago) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([k8s-monitoring-4.5.4](https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.5.4), 1 day ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.0](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.0), 1 day ago) - Prometheus exporter for Windows machines
-- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.3.3](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.3.3), 1 day ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.7.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.7.0), today) - Collection of charts used in my projects
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.2.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.2.2), today) - Prometheus community Helm charts
+- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.11.2](https://github.com/ipitio/backage/releases/tag/v2026.11.2), today) - Endpoint behind badges for GitHub Packages
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.4.0](https://github.com/renovatebot/renovate/releases/tag/45.4.0), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v1.26.0](https://github.com/jkroepke/tabernetes/releases/tag/v1.26.0), 1 day ago) - Kubernetes in Webassembly.
+- [grafana/loki](https://github.com/grafana/loki) ([v4.0.0-rc.6](https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6), 2 days ago) - Like Prometheus, but for logs.
+- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.12.0](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.12.0), 2 days ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.17](https://github.com/Homebrew/brew/releases/tag/7.0.17), 2 days ago) - 🍺 The Package Manager for Everywhere
+- [freelensapp/freelens-fluxcd-extension](https://github.com/freelensapp/freelens-fluxcd-extension) ([v6.2.0](https://github.com/freelensapp/freelens-fluxcd-extension/releases/tag/v6.2.0), 2 days ago) - Freelens FluxCD extension
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.21](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.21), 2 days ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [Set the io.containers.capabilities label on the image](https://github.com/podman-container-tools-community/buildah/pull/18) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Install bash in the image](https://github.com/podman-container-tools-community/skopeo/pull/27) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
-- [Install zig, goreleaser, syft and cosign with mise](https://github.com/podman-container-tools-community/podman/pull/15) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
-- [Install zig, goreleaser, syft and cosign with mise](https://github.com/podman-container-tools-community/buildah/pull/17) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Install zig, goreleaser, syft and cosign with mise](https://github.com/podman-container-tools-community/skopeo/pull/26) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
-- [Build images from released binaries, unify the pipeline, version the Podman 6 dependencies](https://github.com/podman-container-tools-community/podman/pull/14) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
-- [Build images from released binaries, unify the pipeline, storage.conf and netavark dependency](https://github.com/podman-container-tools-community/buildah/pull/16) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Build images from released binaries and unify the pipeline](https://github.com/podman-container-tools-community/skopeo/pull/25) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
-- [Cache the static libseccomp build in pull request CI](https://github.com/podman-container-tools-community/podman/pull/13) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
-- [Cache the static libseccomp build in pull request CI](https://github.com/podman-container-tools-community/buildah/pull/15) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
+- [chore: add a Spring Boot example for the tab node](https://github.com/jkroepke/tabernetes/pull/54) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [Add -username flag](https://github.com/gesellix/markscribe/pull/25) on [gesellix/markscribe](https://github.com/gesellix/markscribe) (today)
+- [Reset query structs before each GitHub query](https://github.com/gesellix/markscribe/pull/24) on [gesellix/markscribe](https://github.com/gesellix/markscribe) (today)
+- [Use stargazerCount instead of the stargazers connection](https://github.com/gesellix/markscribe/pull/23) on [gesellix/markscribe](https://github.com/gesellix/markscribe) (today)
+- [fix(header): centre the avatar logo on the title](https://github.com/jkroepke/blog/pull/188) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat(post): header image with photo credit for the zstd post, lossy WebP](https://github.com/jkroepke/blog/pull/187) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat(header): show the black and white avatar as a round logo](https://github.com/jkroepke/blog/pull/186) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
 
 #### ⭐ Recent Stars
 
-- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (3 weeks ago)
-- [cloudx-io/setup-go](https://github.com/cloudx-io/setup-go) - setup-go with job-isolated caches for high parallelism and high hit rates (1 month ago)
-- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. (2 months ago)
-- [tgoodwin/kamera](https://github.com/tgoodwin/kamera) - kamera is a simulation toolkit for observing, analyzing, and verifying the behavior of Kubernetes control planes. (3 months ago)
-- [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy. (3 months ago)
-- [dominikschlosser/cloud-native-keycloak](https://github.com/dominikschlosser/cloud-native-keycloak) - Examples of how to run Keycloak in a cloud-native way (3 months ago)
-- [travisjakel/okf-mcp](https://github.com/travisjakel/okf-mcp) - MCP server for Open Knowledge Format (OKF) bundles — okf-ingest's deterministic consume verbs (context, search, impact, diff, doctor) as agent tools (3 months ago)
-- [0dust/OKFy](https://github.com/0dust/OKFy) - Turn docs into agent-readable knowledge bundles using Open Knowledge Format (OKF) (3 months ago)
-- [rodcar/okf-atlas-mcp](https://github.com/rodcar/okf-atlas-mcp) - Lightweight OKF bundle consumer exposed as an MCP server. (3 months ago)
-- [serradura/okf](https://github.com/serradura/okf) - OKF (Open Knowledge Format): Durable, structured memory for AI agents. Author, validate, consume, and maintain portable knowledge bundles through an ecosystem of Skills, MCP, an interactive graph, TUI, CLI, Docker, and a Claude Code plugin. 100% local. (3 months ago)
+- [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (2 weeks ago)
+- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (3 weeks ago)
+- [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 month ago)
+- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (1 month ago)
+- [cloudx-io/setup-go](https://github.com/cloudx-io/setup-go) - setup-go with job-isolated caches for high parallelism and high hit rates (2 months ago)
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. (3 months ago)
+- [tgoodwin/kamera](https://github.com/tgoodwin/kamera) - kamera is a simulation toolkit for observing, analyzing, and verifying the behavior of Kubernetes control planes. (4 months ago)
+- [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy. (4 months ago)
+- [dominikschlosser/cloud-native-keycloak](https://github.com/dominikschlosser/cloud-native-keycloak) - Examples of how to run Keycloak in a cloud-native way (4 months ago)
+- [travisjakel/okf-mcp](https://github.com/travisjakel/okf-mcp) - MCP server for Open Knowledge Format (OKF) bundles — okf-ingest's deterministic consume verbs (context, search, impact, diff, doctor) as agent tools (4 months ago)
 
 #### 👯 Check out some of my recent followers
 
-- [Killumall69](https://github.com/Killumall69)
-- [goozcena-gnl](https://github.com/goozcena-gnl)
-- [a4hmad1](https://github.com/a4hmad1)
-- [notsointresting](https://github.com/notsointresting)
-- [nilpntr](https://github.com/nilpntr)
+- [ahmed-code786](https://github.com/ahmed-code786)
+- [aneriondono-a11y](https://github.com/aneriondono-a11y)
+- [giovanniclima](https://github.com/giovanniclima)
+- [chrisjaimon2012](https://github.com/chrisjaimon2012)
+- [ngeorger](https://github.com/ngeorger)
 
 #### 📜 Historical projects
 - [jkroepke/2Moons](https://github.com/jkroepke/2Moons) - First coding project. A browser game engine written in PHP
