@@ -48,13 +48,13 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [feat(post): single sign-on for OpenVPN Community Server with OIDC](https://github.com/jkroepke/blog/pull/190) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [perf(images): faster LCP image, right-sized srcsets, WebP q80](https://github.com/jkroepke/blog/pull/189) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
 - [chore: add a Spring Boot example for the tab node](https://github.com/jkroepke/tabernetes/pull/54) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [Add -username flag](https://github.com/gesellix/markscribe/pull/25) on [gesellix/markscribe](https://github.com/gesellix/markscribe) (today)
 - [Reset query structs before each GitHub query](https://github.com/gesellix/markscribe/pull/24) on [gesellix/markscribe](https://github.com/gesellix/markscribe) (today)
 - [Use stargazerCount instead of the stargazers connection](https://github.com/gesellix/markscribe/pull/23) on [gesellix/markscribe](https://github.com/gesellix/markscribe) (today)
 - [fix(header): centre the avatar logo on the title](https://github.com/jkroepke/blog/pull/188) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [feat(post): header image with photo credit for the zstd post, lossy WebP](https://github.com/jkroepke/blog/pull/187) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [feat(header): show the black and white avatar as a round logo](https://github.com/jkroepke/blog/pull/186) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
 
 #### ⭐ Recent Stars
 
