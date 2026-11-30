@@ -18,8 +18,6 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 )
 
-// https://github.com/muesli/markscribe/pull/103 (gesellix/markscribe)
-// + https://github.com/gesellix/markscribe/pull/23 (stargazerCount, fine-grained PAT)
-// + https://github.com/gesellix/markscribe/pull/24 (null fields keep previous value)
-// + https://github.com/gesellix/markscribe/pull/25 (-username flag, for the workflow token)
-replace github.com/muesli/markscribe v0.6.1-0.20230418075415-d838b6e71dc6 => github.com/jkroepke/markscribe v0.0.0-20261129154415-958b10ad5ad5
+// https://github.com/muesli/markscribe/pull/103: gesellix/markscribe is the maintained fork.
+// It has no tags, so this pins a commit of its default branch.
+replace github.com/muesli/markscribe v0.6.1-0.20230418075415-d838b6e71dc6 => github.com/gesellix/markscribe v0.0.0-20261129224641-3f131e71bae9
