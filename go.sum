@@ -5,8 +5,8 @@ github.com/caarlos0/env/v6 v6.10.1/go.mod h1:hvp/ryKXKipEkcuYjs9mI4bBCg+UI0Yhgm5
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
-github.com/jkroepke/markscribe v0.0.0-20261129154415-958b10ad5ad5 h1:UH1pwLgYvx0nCqe2RXOvXpBR6gv6fZciT8XwtzTNJfw=
-github.com/jkroepke/markscribe v0.0.0-20261129154415-958b10ad5ad5/go.mod h1:+JBVPTFvIeVwbQs0ENpoEeEFYR/0eCw6xMsr25MNzbQ=
+github.com/gesellix/markscribe v0.0.0-20261129224641-3f131e71bae9 h1:pvRxSrDipzbhWfbGXjOaz3gA1VlskBkPtBynRJBzJpQ=
+github.com/gesellix/markscribe v0.0.0-20261129224641-3f131e71bae9/go.mod h1:A/+13951LmEW+IGxUmxNBviazAJ4PpzkEcFJqjGpAPw=
 github.com/mmcdole/gofeed v1.5.0 h1:g5uott2G5jDZmB38VHJzlIuvDIBQMurteRgGLpBd3SY=
 github.com/mmcdole/gofeed v1.5.0/go.mod h1:4TUghKpTQu+4onv8FU6e0tf6JW3jRy/5VkLGwF75yfg=
 github.com/mmcdole/goxpp/v2 v2.0.0 h1:HrSCflxerUEqZQNq3u7ldtmE/XkwnTx4Zpq2DW4i5rQ=
