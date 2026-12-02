@@ -9,8 +9,8 @@ In my free time, I'm going to support and maintain opensource projects. I have a
 I like the challenge of code somewhat in a programming language without knowing how to do it exactly correctly. That's one of the reasons why my projects are written in different languages.
 
 #### 🌱 My current projects
-- [⭐️ 2047 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 531 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 2046 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
+- [⭐️ 533 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -22,47 +22,47 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (1 day ago)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (1 day ago)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 day ago)
-- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (1 day ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) -  (1 day ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
-- [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 day ago)
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (2 days ago)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) -  (today)
+- [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (today)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
+- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (today)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks (1 day ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.0](https://github.com/ipitio/backage/releases/tag/v2026.12.0), today) - Endpoint behind badges for GitHub Packages
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.1), today) - Prometheus community Helm charts
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([alloy-operator-0.10.0](https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.10.0), today) - 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.6.4](https://github.com/renovatebot/renovate/releases/tag/45.6.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.13.0](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.13.0), 1 day ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.18](https://github.com/Homebrew/brew/releases/tag/7.0.18), 1 day ago) - 🍺 The Package Manager for Everywhere
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) ([apt-skopeo](https://github.com/podman-container-tools-community/distribution/releases/tag/apt-skopeo), 1 day ago) - Community maintained APT and RPM repositories for skopeo, buildah and podman
-- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) ([1.21.5](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/releases/tag/1.21.5), 1 day ago) - Prometheus ephemeral storage metrics exporter
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.7.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.7.0), 2 days ago) - Collection of charts used in my projects
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v1.26.0](https://github.com/jkroepke/tabernetes/releases/tag/v1.26.0), 3 days ago) - Kubernetes in Webassembly.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.11.2](https://github.com/renovatebot/renovate/releases/tag/45.11.2), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.0.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.0.0), 1 day ago) - 
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.0](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0), 1 day ago) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.0.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.0.1), 1 day ago) - Prometheus community Helm charts
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v2.14.1](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v2.14.1), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.2](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.2), 1 day ago) - A Prometheus exporter that exposes Windows system and application metrics.
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0-rc.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0), 1 day ago) - The Prometheus monitoring system and time series database.
+- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.53.2](https://github.com/zitadel/oidc/releases/tag/v3.53.2), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) ([1.22.0](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/releases/tag/1.22.0), 1 day ago) - Prometheus ephemeral storage metrics exporter
+- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.0](https://github.com/ipitio/backage/releases/tag/v2026.12.0), 1 day ago) - Endpoint behind badges for GitHub Packages
 
 #### 🔨 My recent Pull Requests
 
-- [docs: add a short release guide for maintainers](https://github.com/prometheus-community/windows_exporter/pull/2867) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
-- [ci: choose the release signer with vars.SIGNPATH_ENABLED](https://github.com/prometheus-community/windows_exporter/pull/2865) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
-- [Add the release-pkg-index composite action](https://github.com/jkroepke/release-pkg-index/pull/1) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
-- [feat(packaging): APT and dnf repositories with every release on gh-pages](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1321) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
-- [[docs] Use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/prometheus-community/helm-charts/pull/7675) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
-- [Fix the publish run when no tool has new releases](https://github.com/podman-container-tools-community/distribution/pull/3) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (1 day ago)
-- [Make README.md a short end-user install guide, skip publish for Markdown changes](https://github.com/podman-container-tools-community/distribution/pull/2) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (1 day ago)
-- [Move apt and dnf installs to the distribution repository](https://github.com/podman-container-tools-community/podman/pull/46) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
-- [Move apt and dnf installs to the distribution repository](https://github.com/podman-container-tools-community/buildah/pull/50) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Move apt and dnf installs to the distribution repository](https://github.com/podman-container-tools-community/skopeo/pull/57) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
+- [chore: contributor guide, issue and PR templates, label-based release notes](https://github.com/jkroepke/release-pkg-index/pull/5) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
+- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/msi-builder/pull/239) on [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) (1 day ago)
+- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/tabernetes/pull/55) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1323) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
+- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/access-log-exporter/pull/352) on [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) (1 day ago)
+- [docs: release trigger in the example workflow, Apache 2.0 license](https://github.com/jkroepke/release-pkg-index/pull/4) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
+- [feat: semantic-release with a moving major tag, README for end users](https://github.com/jkroepke/release-pkg-index/pull/3) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
+- [Publish through createCommitOnBranch (signed commits), add formats](https://github.com/jkroepke/release-pkg-index/pull/2) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
+- [chore(deps): pin the LoveIt theme in hugo.toml instead of go.mod](https://github.com/jkroepke/blog/pull/192) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
+- [feat: support ref-aware static CI linting via GraphQL](https://github.com/timo-reymann/gitlab-ci-verify/pull/279) on [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) (1 day ago)
 
 #### ⭐ Recent Stars
 
 - [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (2 weeks ago)
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (4 weeks ago)
+- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 month ago)
 - [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (2 months ago)
 - [cloudx-io/setup-go](https://github.com/cloudx-io/setup-go) - setup-go with job-isolated caches for high parallelism and high hit rates (2 months ago)
