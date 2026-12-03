@@ -10,7 +10,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🌱 My current projects
 - [⭐️ 2046 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 533 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 535 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -24,40 +24,40 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (today)
-- [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (today)
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (today)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (today)
-- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (today)
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
-- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks (1 day ago)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (today)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (1 day ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (1 day ago)
+- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (1 day ago)
+- [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.19](https://github.com/Homebrew/brew/releases/tag/7.0.19), today) - 🍺 The Package Manager for Everywhere
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.0.2), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.12.1](https://github.com/renovatebot/renovate/releases/tag/45.12.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) ([1.22.1](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/releases/tag/1.22.1), today) - Prometheus ephemeral storage metrics exporter
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.0.2](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.0.2), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.0](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0), 1 day ago) - 
-- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v2.14.1](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v2.14.1), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.2](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.2), 1 day ago) - A Prometheus exporter that exposes Windows system and application metrics.
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0-rc.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0), 1 day ago) - The Prometheus monitoring system and time series database.
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.53.2](https://github.com/zitadel/oidc/releases/tag/v3.53.2), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-elasticsearch-exporter-8.3.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-elasticsearch-exporter-8.3.0), today) - Prometheus community Helm charts
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.1](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1), today) - 
+- [hashicorp/terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm) ([v5.16.0](https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0), today) - Terraform provider for Azure Resource Manager
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.14.1](https://github.com/renovatebot/renovate/releases/tag/45.14.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.14.0](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.14.0), today) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.6](https://github.com/prometheus/prometheus/releases/tag/v3.13.6), today) - The Prometheus monitoring system and time series database.
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.0.4](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.0.4), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.0](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.0), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.19](https://github.com/Homebrew/brew/releases/tag/7.0.19), 1 day ago) - 🍺 The Package Manager for Everywhere
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) ([1.22.1](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/releases/tag/1.22.1), 1 day ago) - Prometheus ephemeral storage metrics exporter
 
 #### 🔨 My recent Pull Requests
 
-- [fix: refuse symbolic links on the Pages branch, read breaking changes only from the title](https://github.com/jkroepke/release-pkg-index/pull/13) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [os: add windows_os_reboot_required metric](https://github.com/prometheus-community/windows_exporter/pull/2871) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
-- [Build the repositories with release-pkg-index](https://github.com/podman-container-tools-community/distribution/pull/5) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (today)
-- [fix: name and id every step of the action, for readable logs](https://github.com/jkroepke/release-pkg-index/pull/9) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [chore: add Renovate with the shared configuration](https://github.com/jkroepke/release-pkg-index/pull/7) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [fix: harden publishing, tolerate repositories without packages](https://github.com/jkroepke/release-pkg-index/pull/6) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [chore: contributor guide, issue and PR templates, label-based release notes](https://github.com/jkroepke/release-pkg-index/pull/5) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
-- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/msi-builder/pull/239) on [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) (1 day ago)
-- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/tabernetes/pull/55) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [docs: use CONTRIBUTING.md as the single source of rules and add AI guidance](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1323) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
+- [feat: shorten the authentication URL with a more compact OAuth2 state](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1326) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(oauth2): show a retry page when the identity provider is unreachable](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1325) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(ssf): stop accepting SET signing keys the transmitter removed](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1324) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [perf(js): load optional features and their libraries only where used](https://github.com/dillonzq/LoveIt/pull/1156) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (today)
+- [feat(image): set the widths and sizes of content images in params.image](https://github.com/dillonzq/LoveIt/pull/1155) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (today)
+- [feat(security): build the Content-Security-Policy from directives a page can extend](https://github.com/dillonzq/LoveIt/pull/1154) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (today)
+- [feat(seo): describe the site author as one Person in the JSON-LD](https://github.com/dillonzq/LoveIt/pull/1153) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (today)
+- [feat(single): show a caption under the featured image](https://github.com/dillonzq/LoveIt/pull/1152) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (today)
+- [chore(deps): follow LoveIt master until its next release](https://github.com/jkroepke/blog/pull/201) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [perf: load lightGallery only on posts with gallery images](https://github.com/jkroepke/blog/pull/200) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
 
 #### ⭐ Recent Stars
 
