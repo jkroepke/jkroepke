@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
-- [containers-community/distribution](https://github.com/containers-community/distribution) - Signed APT and RPM repository for netavark, aardvark-dns and containers-common, hosted on GitHub Pages (1 day ago)
-- [containers-community/aardvark-dns](https://github.com/containers-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (today)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (today)
+- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (today)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 day ago)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
-- [containers-community/netavark](https://github.com/containers-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
-- [containers-community/.github](https://github.com/containers-community/.github) - Organization profile, contribution guidelines and community health files for containers-community (1 day ago)
-- [containers-community/containers-common](https://github.com/containers-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 day ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (1 day ago)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.0), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.15.3](https://github.com/renovatebot/renovate/releases/tag/45.15.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.1), 1 day ago) - Prometheus community Helm charts
-- [containers-community/aardvark-dns](https://github.com/containers-community/aardvark-dns) ([v2.0.0](https://github.com/containers-community/aardvark-dns/releases/tag/v2.0.0), 1 day ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
-- [containers-community/containers-common](https://github.com/containers-community/containers-common) ([v0.69.0](https://github.com/containers-community/containers-common/releases/tag/v0.69.0), 1 day ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
-- [containers-community/netavark](https://github.com/containers-community/netavark) ([v2.0.0](https://github.com/containers-community/netavark/releases/tag/v2.0.0), 1 day ago) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 1 day ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.69.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.69.0), 1 day ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) ([v2.0.0](https://github.com/podman-container-tools-community/netavark/releases/tag/v2.0.0), 1 day ago) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 - [databus23/helm-diff](https://github.com/databus23/helm-diff) ([v3.15.16](https://github.com/databus23/helm-diff/releases/tag/v3.15.16), 1 day ago) - A helm plugin that shows a diff explaining what a helm upgrade would change
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.90](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.90), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.2](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.2), 2 days ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.0.5](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.0.5), 2 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 
 #### 🔨 My recent Pull Requests
 
-- [Package and sign the binaries the test job built](https://github.com/containers-community/aardvark-dns/pull/4) on [containers-community/aardvark-dns](https://github.com/containers-community/aardvark-dns) (1 day ago)
-- [Package and sign the binaries the test job built](https://github.com/containers-community/netavark/pull/4) on [containers-community/netavark](https://github.com/containers-community/netavark) (1 day ago)
+- [List netavark, aardvark-dns and containers-common in the profile](https://github.com/podman-container-tools-community/.github/pull/8) on [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) (today)
+- [Publish one repository for all tools, with netavark and friends](https://github.com/podman-container-tools-community/distribution/pull/10) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (today)
+- [fix: smoke test RPMs that an earlier package pulled in](https://github.com/jkroepke/release-pkg-index/pull/18) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
+- [Move to podman-container-tools-community, break our old tools](https://github.com/podman-container-tools-community/containers-common/pull/3) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
+- [Point everything at podman-container-tools-community](https://github.com/podman-container-tools-community/aardvark-dns/pull/5) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
+- [Point everything at podman-container-tools-community](https://github.com/podman-container-tools-community/netavark/pull/5) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
+- [feat: merge all repositories into one with the name input](https://github.com/jkroepke/release-pkg-index/pull/17) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
+- [Package and sign the binaries the test job built](https://github.com/podman-container-tools-community/aardvark-dns/pull/4) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (1 day ago)
+- [Package and sign the binaries the test job built](https://github.com/podman-container-tools-community/netavark/pull/4) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (1 day ago)
 - [Narrow install.sh and the publish token](https://github.com/podman-container-tools-community/distribution/pull/9) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (1 day ago)
-- [Accept only vX.Y.Z tags from upstream](https://github.com/podman-container-tools-community/podman/pull/52) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
-- [Accept only vX.Y.Z tags from upstream](https://github.com/podman-container-tools-community/buildah/pull/55) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Accept only vX.Y.Z tags from upstream](https://github.com/podman-container-tools-community/skopeo/pull/61) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
-- [Add install.sh and the containers-community repositories for Podman 6](https://github.com/podman-container-tools-community/distribution/pull/8) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (1 day ago)
-- [fix(post): correct the network policy tip of the DNS hijacking post and simplify its wording](https://github.com/jkroepke/blog/pull/206) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
-- [chore(deps): update LoveIt to master 2ce1a4d and drop the author link tag](https://github.com/jkroepke/blog/pull/205) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
-- [chore(deps): update LoveIt to master 2d23e50 and drop the caption override](https://github.com/jkroepke/blog/pull/204) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
 
 #### ⭐ Recent Stars
 
