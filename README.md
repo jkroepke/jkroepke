@@ -35,7 +35,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.17.0](https://github.com/renovatebot/renovate/releases/tag/45.17.0), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.17.1](https://github.com/renovatebot/renovate/releases/tag/45.17.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.3.1), 1 day ago) - Prometheus community Helm charts
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), 1 day ago) - 
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 1 day ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
