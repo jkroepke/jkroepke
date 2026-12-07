@@ -35,16 +35,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.17.1](https://github.com/renovatebot/renovate/releases/tag/45.17.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.3.1), 1 day ago) - Prometheus community Helm charts
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), 1 day ago) - 
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.20](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.20), today) - 
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), today) - 🍺 The Package Manager for Everywhere
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.20.1](https://github.com/renovatebot/renovate/releases/tag/45.20.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-yet-another-cloudwatch-exporter-0.51.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-yet-another-cloudwatch-exporter-0.51.0), today) - Prometheus community Helm charts
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 1 day ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 2 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 3 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 3 days ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 - [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) ([v2.0.0](https://github.com/podman-container-tools-community/netavark/releases/tag/v2.0.0), 3 days ago) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 - [databus23/helm-diff](https://github.com/databus23/helm-diff) ([v3.15.16](https://github.com/databus23/helm-diff/releases/tag/v3.15.16), 3 days ago) - A helm plugin that shows a diff explaining what a helm upgrade would change
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.90](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.90), 3 days ago) - Github Action for installing vals (https://github.com/getsops/sops)
 
 #### 🔨 My recent Pull Requests
 
