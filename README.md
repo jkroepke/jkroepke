@@ -10,7 +10,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🌱 My current projects
 - [⭐️ 2047 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 535 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 534 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -35,16 +35,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.20.5](https://github.com/renovatebot/renovate/releases/tag/45.20.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-yet-another-cloudwatch-exporter-0.52.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-yet-another-cloudwatch-exporter-0.52.0), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.23.2](https://github.com/renovatebot/renovate/releases/tag/45.23.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), today) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0-rc.1](https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1), today) - The Prometheus monitoring system and time series database.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.6.0), today) - Prometheus community Helm charts
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.20](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.20), 1 day ago) - 
 - [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 1 day ago) - 🍺 The Package Manager for Everywhere
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 2 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 3 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 4 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 4 days ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) ([v2.0.0](https://github.com/podman-container-tools-community/netavark/releases/tag/v2.0.0), 4 days ago) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
-- [databus23/helm-diff](https://github.com/databus23/helm-diff) ([v3.15.16](https://github.com/databus23/helm-diff/releases/tag/v3.15.16), 4 days ago) - A helm plugin that shows a diff explaining what a helm upgrade would change
 
 #### 🔨 My recent Pull Requests
 
