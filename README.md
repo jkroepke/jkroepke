@@ -35,10 +35,10 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.24.1](https://github.com/renovatebot/renovate/releases/tag/45.24.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([k8s-monitoring-4.6.3](https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.3), 1 day ago) - 
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.7](https://github.com/prometheus/prometheus/releases/tag/v3.13.7), today) - The Prometheus monitoring system and time series database.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.2](https://github.com/renovatebot/renovate/releases/tag/45.25.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.3](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.3), today) - 
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0-rc.1](https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1), 1 day ago) - The Prometheus monitoring system and time series database.
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.6.0), 1 day ago) - Prometheus community Helm charts
 - [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 2 days ago) - 🍺 The Package Manager for Everywhere
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 3 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
@@ -48,6 +48,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (today)
+- [Switch container base image to distroless](https://github.com/rmb938/hostport-allocator/pull/123) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (today)
 - [[docs] Add SECURITY.md](https://github.com/grafana-community/helm-charts/pull/1074) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
 - [chore(deps): update LoveIt to master ada1c0e and drop the image override](https://github.com/jkroepke/blog/pull/207) on [jkroepke/blog](https://github.com/jkroepke/blog) (4 days ago)
 - [List netavark, aardvark-dns and containers-common in the profile](https://github.com/podman-container-tools-community/.github/pull/8) on [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) (4 days ago)
@@ -56,8 +58,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [Move to podman-container-tools-community, break our old tools](https://github.com/podman-container-tools-community/containers-common/pull/3) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (4 days ago)
 - [Point everything at podman-container-tools-community](https://github.com/podman-container-tools-community/aardvark-dns/pull/5) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (4 days ago)
 - [Point everything at podman-container-tools-community](https://github.com/podman-container-tools-community/netavark/pull/5) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (4 days ago)
-- [feat: merge all repositories into one with the name input](https://github.com/jkroepke/release-pkg-index/pull/17) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (4 days ago)
-- [Package and sign the binaries the test job built](https://github.com/podman-container-tools-community/aardvark-dns/pull/4) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (5 days ago)
 
 #### ⭐ Recent Stars
 
