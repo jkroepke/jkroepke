@@ -22,46 +22,46 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (3 days ago)
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (4 days ago)
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (4 days ago)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (4 days ago)
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (4 days ago)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (4 days ago)
-- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (4 days ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (4 days ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (4 days ago)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (4 days ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (today)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (5 days ago)
+- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (5 days ago)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (5 days ago)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (5 days ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (5 days ago)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (5 days ago)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.7](https://github.com/prometheus/prometheus/releases/tag/v3.13.7), today) - The Prometheus monitoring system and time series database.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.2](https://github.com/renovatebot/renovate/releases/tag/45.25.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.3](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.3), today) - 
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.6.0), 1 day ago) - Prometheus community Helm charts
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 2 days ago) - 🍺 The Package Manager for Everywhere
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 3 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 4 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 5 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 5 days ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.1.0), today) - Prometheus community Helm charts
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([alloy-1.16.1](https://github.com/grafana/helm-charts/releases/tag/alloy-1.16.1), today) - 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.3](https://github.com/renovatebot/renovate/releases/tag/45.25.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.7](https://github.com/prometheus/prometheus/releases/tag/v3.13.7), 1 day ago) - The Prometheus monitoring system and time series database.
+- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 2 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 3 days ago) - 🍺 The Package Manager for Everywhere
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 4 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 5 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 6 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 6 days ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 
 #### 🔨 My recent Pull Requests
 
-- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (today)
-- [Switch container base image to distroless](https://github.com/rmb938/hostport-allocator/pull/123) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (today)
-- [[docs] Add SECURITY.md](https://github.com/grafana-community/helm-charts/pull/1074) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
-- [chore(deps): update LoveIt to master ada1c0e and drop the image override](https://github.com/jkroepke/blog/pull/207) on [jkroepke/blog](https://github.com/jkroepke/blog) (4 days ago)
-- [List netavark, aardvark-dns and containers-common in the profile](https://github.com/podman-container-tools-community/.github/pull/8) on [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) (4 days ago)
-- [Publish one repository for all tools, with netavark and friends](https://github.com/podman-container-tools-community/distribution/pull/10) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (4 days ago)
-- [fix: smoke test RPMs that an earlier package pulled in](https://github.com/jkroepke/release-pkg-index/pull/18) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (4 days ago)
-- [Move to podman-container-tools-community, break our old tools](https://github.com/podman-container-tools-community/containers-common/pull/3) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (4 days ago)
-- [Point everything at podman-container-tools-community](https://github.com/podman-container-tools-community/aardvark-dns/pull/5) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (4 days ago)
-- [Point everything at podman-container-tools-community](https://github.com/podman-container-tools-community/netavark/pull/5) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (4 days ago)
+- [chore: run the publish self-test only on main and by hand](https://github.com/jkroepke/release-pkg-index/pull/19) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
+- [Add section-level catalog tools for small context windows](https://github.com/jkroepke/okf-crossplane-v2/pull/182) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (1 day ago)
+- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (1 day ago)
+- [Switch container base image to distroless](https://github.com/rmb938/hostport-allocator/pull/123) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (1 day ago)
+- [[docs] Add SECURITY.md](https://github.com/grafana-community/helm-charts/pull/1074) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
+- [chore(deps): update LoveIt to master ada1c0e and drop the image override](https://github.com/jkroepke/blog/pull/207) on [jkroepke/blog](https://github.com/jkroepke/blog) (5 days ago)
+- [List netavark, aardvark-dns and containers-common in the profile](https://github.com/podman-container-tools-community/.github/pull/8) on [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) (5 days ago)
+- [Publish one repository for all tools, with netavark and friends](https://github.com/podman-container-tools-community/distribution/pull/10) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (5 days ago)
+- [fix: smoke test RPMs that an earlier package pulled in](https://github.com/jkroepke/release-pkg-index/pull/18) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (5 days ago)
+- [Move to podman-container-tools-community, break our old tools](https://github.com/podman-container-tools-community/containers-common/pull/3) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (5 days ago)
 
 #### ⭐ Recent Stars
 
-- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (3 days ago)
+- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (4 days ago)
 - [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (3 weeks ago)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 month ago)
