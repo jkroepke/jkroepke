@@ -35,6 +35,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.91](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.91), today) - Github Action for installing vals (https://github.com/getsops/sops)
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.130](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.130), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.123](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.123), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.28.5](https://github.com/renovatebot/renovate/releases/tag/45.28.5), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.4](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.4), 1 day ago) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-adapter-5.4.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-adapter-5.4.3), 1 day ago) - Prometheus community Helm charts
@@ -42,9 +45,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 3 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 4 days ago) - 🍺 The Package Manager for Everywhere
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 5 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 6 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 1 week ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 1 week ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 
 #### 🔨 My recent Pull Requests
 
