@@ -22,10 +22,10 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 day ago)
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (1 day ago)
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
 - [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (5 days ago)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (6 days ago)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (6 days ago)
@@ -35,16 +35,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.91](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.91), today) - Github Action for installing vals (https://github.com/getsops/sops)
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.130](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.130), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.123](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.123), today) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.28.5](https://github.com/renovatebot/renovate/releases/tag/45.28.5), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.4](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.4), 1 day ago) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-adapter-5.4.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-adapter-5.4.3), 1 day ago) - Prometheus community Helm charts
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.7](https://github.com/prometheus/prometheus/releases/tag/v3.13.7), 2 days ago) - The Prometheus monitoring system and time series database.
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 3 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 4 days ago) - 🍺 The Package Manager for Everywhere
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 5 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.21](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.21), today) - 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.30.1](https://github.com/renovatebot/renovate/releases/tag/45.30.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.3](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.3), today) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.2.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.2.1), today) - Prometheus community Helm charts
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.1](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.1), today) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.21](https://github.com/Homebrew/brew/releases/tag/7.0.21), today) - 🍺 The Package Manager for Everywhere
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.92](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.92), today) - Github Action for installing vals (https://github.com/getsops/sops)
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0), today) - The Prometheus monitoring system and time series database.
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.124](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.124), today) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.131](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.131), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 
 #### 🔨 My recent Pull Requests
 
@@ -74,11 +74,11 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👯 Check out some of my recent followers
 
+- [fabian-schmitt](https://github.com/fabian-schmitt)
 - [lalet](https://github.com/lalet)
 - [pilotpirxie](https://github.com/pilotpirxie)
 - [alexrashed](https://github.com/alexrashed)
 - [ahmed-code786](https://github.com/ahmed-code786)
-- [aneriondono-a11y](https://github.com/aneriondono-a11y)
 
 #### 📜 Historical projects
 - [jkroepke/2Moons](https://github.com/jkroepke/2Moons) - First coding project. A browser game engine written in PHP
