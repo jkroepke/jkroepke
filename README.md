@@ -10,7 +10,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🌱 My current projects
 - [⭐️ 2047 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 534 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 535 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -22,47 +22,47 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (today)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (5 days ago)
-- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (5 days ago)
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (5 days ago)
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (5 days ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (5 days ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (5 days ago)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (5 days ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 day ago)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (1 day ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (5 days ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (6 days ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (6 days ago)
+- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (6 days ago)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (6 days ago)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (6 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.1.0), today) - Prometheus community Helm charts
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([alloy-1.16.1](https://github.com/grafana/helm-charts/releases/tag/alloy-1.16.1), today) - 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.3](https://github.com/renovatebot/renovate/releases/tag/45.25.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.7](https://github.com/prometheus/prometheus/releases/tag/v3.13.7), 1 day ago) - The Prometheus monitoring system and time series database.
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 2 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 3 days ago) - 🍺 The Package Manager for Everywhere
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 4 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 5 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 6 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 6 days ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.28.5](https://github.com/renovatebot/renovate/releases/tag/45.28.5), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.4](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.4), 1 day ago) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-adapter-5.4.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-adapter-5.4.3), 1 day ago) - Prometheus community Helm charts
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.13.7](https://github.com/prometheus/prometheus/releases/tag/v3.13.7), 2 days ago) - The Prometheus monitoring system and time series database.
+- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.55.1](https://github.com/zitadel/oidc/releases/tag/v3.55.1), 3 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20), 4 days ago) - 🍺 The Package Manager for Everywhere
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.70.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.70.0), 5 days ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.1.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.1.1), 6 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.129](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.129), 1 week ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.0.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.0.0), 1 week ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 
 #### 🔨 My recent Pull Requests
 
-- [chore: run the publish self-test only on main and by hand](https://github.com/jkroepke/release-pkg-index/pull/19) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [Add section-level catalog tools for small context windows](https://github.com/jkroepke/okf-crossplane-v2/pull/182) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (1 day ago)
-- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (1 day ago)
-- [Switch container base image to distroless](https://github.com/rmb938/hostport-allocator/pull/123) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (1 day ago)
-- [[docs] Add SECURITY.md](https://github.com/grafana-community/helm-charts/pull/1074) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
-- [chore(deps): update LoveIt to master ada1c0e and drop the image override](https://github.com/jkroepke/blog/pull/207) on [jkroepke/blog](https://github.com/jkroepke/blog) (5 days ago)
-- [List netavark, aardvark-dns and containers-common in the profile](https://github.com/podman-container-tools-community/.github/pull/8) on [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) (5 days ago)
-- [Publish one repository for all tools, with netavark and friends](https://github.com/podman-container-tools-community/distribution/pull/10) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (5 days ago)
-- [fix: smoke test RPMs that an earlier package pulled in](https://github.com/jkroepke/release-pkg-index/pull/18) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (5 days ago)
-- [Move to podman-container-tools-community, break our old tools](https://github.com/podman-container-tools-community/containers-common/pull/3) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (5 days ago)
+- [feat(openvpn): add openvpn.deny-mode to keep connected clients on failed sign-ins](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1329) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(releaser): use the release asset digest in the index](https://github.com/helm/chart-releaser/pull/697) on [helm/chart-releaser](https://github.com/helm/chart-releaser) (1 day ago)
+- [Fix index.yaml digests that don't match the published release assets](https://github.com/grafana-community/helm-charts/pull/1085) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
+- [[CI] Skip chart unit tests in Renovate](https://github.com/jkroepke/helm-charts/pull/176) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
+- [[CI] Skip unit test files in Renovate](https://github.com/prometheus-community/helm-charts/pull/7722) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
+- [Install the skill and a local MCP server with one command](https://github.com/jkroepke/okf-crossplane-v2/pull/183) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (1 day ago)
+- [chore: run the publish self-test only on main and by hand](https://github.com/jkroepke/release-pkg-index/pull/19) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
+- [Add section-level catalog tools for small context windows](https://github.com/jkroepke/okf-crossplane-v2/pull/182) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (2 days ago)
+- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (2 days ago)
+- [Switch container base image to distroless](https://github.com/rmb938/hostport-allocator/pull/123) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (2 days ago)
 
 #### ⭐ Recent Stars
 
-- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (4 days ago)
-- [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (3 weeks ago)
+- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (5 days ago)
+- [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (4 weeks ago)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 month ago)
 - [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (2 months ago)
