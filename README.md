@@ -22,52 +22,52 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 day ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (1 day ago)
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (5 days ago)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (6 days ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (6 days ago)
-- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (6 days ago)
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (6 days ago)
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (6 days ago)
+- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (today)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (2 days ago)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (2 days ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (2 days ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (6 days ago)
+- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (1 week ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 week ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (1 week ago)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 week ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.21](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.21), today) - 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.30.1](https://github.com/renovatebot/renovate/releases/tag/45.30.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.3](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.3), today) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.2.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.2.1), today) - Prometheus community Helm charts
-- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.1](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.1), today) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.21](https://github.com/Homebrew/brew/releases/tag/7.0.21), today) - 🍺 The Package Manager for Everywhere
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.92](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.92), today) - Github Action for installing vals (https://github.com/getsops/sops)
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0), today) - The Prometheus monitoring system and time series database.
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.124](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.124), today) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.131](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.131), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.30.3](https://github.com/renovatebot/renovate/releases/tag/45.30.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-fastly-exporter-0.16.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-fastly-exporter-0.16.0), 1 day ago) - Prometheus community Helm charts
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.94](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.94), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.133](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.133), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.125](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.125), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.21](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.21), 1 day ago) - 
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.3](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.3), 1 day ago) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.1](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.1), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.21](https://github.com/Homebrew/brew/releases/tag/7.0.21), 1 day ago) - 🍺 The Package Manager for Everywhere
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) ([v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0), 1 day ago) - The Prometheus monitoring system and time series database.
 
 #### 🔨 My recent Pull Requests
 
-- [feat(openvpn): add openvpn.deny-mode to keep connected clients on failed sign-ins](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1329) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(releaser): use the release asset digest in the index](https://github.com/helm/chart-releaser/pull/697) on [helm/chart-releaser](https://github.com/helm/chart-releaser) (1 day ago)
-- [Fix index.yaml digests that don't match the published release assets](https://github.com/grafana-community/helm-charts/pull/1085) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
-- [[CI] Skip chart unit tests in Renovate](https://github.com/jkroepke/helm-charts/pull/176) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
-- [[CI] Skip unit test files in Renovate](https://github.com/prometheus-community/helm-charts/pull/7722) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
-- [Install the skill and a local MCP server with one command](https://github.com/jkroepke/okf-crossplane-v2/pull/183) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (1 day ago)
-- [chore: run the publish self-test only on main and by hand](https://github.com/jkroepke/release-pkg-index/pull/19) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
-- [Add section-level catalog tools for small context windows](https://github.com/jkroepke/okf-crossplane-v2/pull/182) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (2 days ago)
-- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (2 days ago)
-- [Switch container base image to distroless](https://github.com/rmb938/hostport-allocator/pull/123) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (2 days ago)
+- [chore(deps): pin LoveIt to v0.4.3](https://github.com/jkroepke/blog/pull/212) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat(openvpn): add openvpn.deny-mode to keep connected clients on failed sign-ins](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1329) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
+- [fix(releaser): use the release asset digest in the index](https://github.com/helm/chart-releaser/pull/697) on [helm/chart-releaser](https://github.com/helm/chart-releaser) (2 days ago)
+- [Fix index.yaml digests that don't match the published release assets](https://github.com/grafana-community/helm-charts/pull/1085) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
+- [[CI] Skip chart unit tests in Renovate](https://github.com/jkroepke/helm-charts/pull/176) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (2 days ago)
+- [[CI] Skip unit test files in Renovate](https://github.com/prometheus-community/helm-charts/pull/7722) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (2 days ago)
+- [Install the skill and a local MCP server with one command](https://github.com/jkroepke/okf-crossplane-v2/pull/183) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (2 days ago)
+- [chore: run the publish self-test only on main and by hand](https://github.com/jkroepke/release-pkg-index/pull/19) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (2 days ago)
+- [Add section-level catalog tools for small context windows](https://github.com/jkroepke/okf-crossplane-v2/pull/182) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (3 days ago)
+- [Expose the allocated host port as a Secret](https://github.com/rmb938/hostport-allocator/pull/124) on [rmb938/hostport-allocator](https://github.com/rmb938/hostport-allocator) (3 days ago)
 
 #### ⭐ Recent Stars
 
-- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (5 days ago)
+- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (6 days ago)
 - [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (4 weeks ago)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 month ago)
 - [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (2 months ago)
 - [cloudx-io/setup-go](https://github.com/cloudx-io/setup-go) - setup-go with job-isolated caches for high parallelism and high hit rates (2 months ago)
-- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. (3 months ago)
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. (4 months ago)
 - [tgoodwin/kamera](https://github.com/tgoodwin/kamera) - kamera is a simulation toolkit for observing, analyzing, and verifying the behavior of Kubernetes control planes. (4 months ago)
 - [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy. (4 months ago)
 - [dominikschlosser/cloud-native-keycloak](https://github.com/dominikschlosser/cloud-native-keycloak) - Examples of how to run Keycloak in a cloud-native way (4 months ago)
