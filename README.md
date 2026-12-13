@@ -35,8 +35,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.30.10](https://github.com/renovatebot/renovate/releases/tag/45.30.10), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-fastly-exporter-0.16.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-fastly-exporter-0.16.0), 2 days ago) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.32.2](https://github.com/renovatebot/renovate/releases/tag/45.32.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-redis-exporter-6.40.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-redis-exporter-6.40.0), today) - Prometheus community Helm charts
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.94](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.94), 2 days ago) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.133](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.133), 2 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.125](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.125), 2 days ago) - Github Action for installing vals (https://github.com/helmfile/vals)
