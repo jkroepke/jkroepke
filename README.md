@@ -10,7 +10,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🌱 My current projects
 - [⭐️ 2047 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 535 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 536 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -24,30 +24,32 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (today)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 day ago)
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 day ago)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - ❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题 (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 day ago)
 - [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
 - [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (1 day ago)
 - [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (1 day ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([rollout-operator-0.57.0](https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.57.0), today) - 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.32.5](https://github.com/renovatebot/renovate/releases/tag/45.32.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-adapter-5.4.4](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-adapter-5.4.4), 1 day ago) - Prometheus community Helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-blackbox-exporter-12.2.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-blackbox-exporter-12.2.0), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.35.2](https://github.com/renovatebot/renovate/releases/tag/45.35.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([alloy-operator-0.11.0](https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.11.0), today) - 
+- [grafana/loki](https://github.com/grafana/loki) ([v4.0.0-rc.7](https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7), today) - Like Prometheus, but for logs.
+- [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) ([v0.96.0](https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.96.0), today) - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.0), 1 day ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.0), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 - [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) ([v2.0.0](https://github.com/podman-container-tools-community/netavark/releases/tag/v2.0.0), 1 day ago) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 - [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) ([v2.1.0](https://github.com/podman-container-tools-community/aardvark-dns/releases/tag/v2.1.0), 1 day ago) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) ([v0.69.0](https://github.com/podman-container-tools-community/containers-common/releases/tag/v0.69.0), 1 day ago) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.94](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.94), 3 days ago) - Github Action for installing vals (https://github.com/getsops/sops)
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.133](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.133), 3 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 
 #### 🔨 My recent Pull Requests
 
+- [fix(post): note that ndots:1 does not protect internal names](https://github.com/jkroepke/blog/pull/217) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [fix(post): show that kubernetes.default.svc can be hijacked too](https://github.com/jkroepke/blog/pull/216) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
 - [Render GitHub Pages with okf-ingest instead of okf-generator](https://github.com/jkroepke/okf-crossplane-v2/pull/189) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
 - [Index only packages our key signed, under their repository's name](https://github.com/podman-container-tools-community/distribution/pull/13) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (1 day ago)
 - [feat: verify package signatures and restrict package names per repository](https://github.com/jkroepke/release-pkg-index/pull/21) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (1 day ago)
@@ -56,8 +58,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [Try again when GitHub answers sync with a 5xx](https://github.com/podman-container-tools-community/netavark/pull/7) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (1 day ago)
 - [Cover the last five minors, take netavark from the Alpine release](https://github.com/podman-container-tools-community/podman/pull/56) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
 - [Cover the last five minors, survive a GitHub 5xx in sync](https://github.com/podman-container-tools-community/buildah/pull/59) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Cover the last five minors, survive a GitHub 5xx in sync](https://github.com/podman-container-tools-community/skopeo/pull/65) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
-- [Describe all six builds in the profile and policies](https://github.com/podman-container-tools-community/.github/pull/9) on [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) (1 day ago)
 
 #### ⭐ Recent Stars
 
