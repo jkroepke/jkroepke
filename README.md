@@ -22,21 +22,21 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
+- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (today)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (3 days ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (4 days ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (4 days ago)
 - [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (4 days ago)
 - [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (4 days ago)
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (4 days ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
 - [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (4 days ago)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (4 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.40.0](https://github.com/renovatebot/renovate/releases/tag/45.40.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.5.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.5.0), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.39.1](https://github.com/renovatebot/renovate/releases/tag/45.39.1), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 1 day ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 2 days ago) - 
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.1](https://github.com/ipitio/backage/releases/tag/v2026.12.1), 2 days ago) - Endpoint behind badges for GitHub Packages
@@ -48,6 +48,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [[kafka] Rework chart for KRaft with TLS, monitoring and tests](https://github.com/jkroepke/helm-charts/pull/177) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (today)
 - [feat: render shortcodes as Markdown and add an optional llms-full.txt](https://github.com/dillonzq/LoveIt/pull/1203) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (1 day ago)
 - [feat(seo): write one linked JSON-LD @graph per page](https://github.com/dillonzq/LoveIt/pull/1202) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (1 day ago)
 - [chore(theme): update LoveIt to v0.4.4 and drop covered overrides](https://github.com/jkroepke/blog/pull/218) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
@@ -57,7 +58,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [Index only packages our key signed, under their repository's name](https://github.com/podman-container-tools-community/distribution/pull/13) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (4 days ago)
 - [feat: verify package signatures and restrict package names per repository](https://github.com/jkroepke/release-pkg-index/pull/21) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (4 days ago)
 - [Try again when GitHub answers sync with a 5xx](https://github.com/podman-container-tools-community/containers-common/pull/5) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (4 days ago)
-- [Try again when GitHub answers sync with a 5xx](https://github.com/podman-container-tools-community/aardvark-dns/pull/7) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (4 days ago)
 
 #### ⭐ Recent Stars
 
