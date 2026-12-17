@@ -35,8 +35,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.40.0](https://github.com/renovatebot/renovate/releases/tag/45.40.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.5.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.5.0), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.40.2](https://github.com/renovatebot/renovate/releases/tag/45.40.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.6.0), today) - Prometheus community Helm charts
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 1 day ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 2 days ago) - 
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.1](https://github.com/ipitio/backage/releases/tag/v2026.12.1), 2 days ago) - Endpoint behind badges for GitHub Packages
@@ -48,6 +48,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [pdh: replay recorded counter data in collector tests](https://github.com/prometheus-community/windows_exporter/pull/2888) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
+- [[kafka] Manage topics, ACLs and client certificates](https://github.com/jkroepke/helm-charts/pull/178) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (today)
 - [[kafka] Rework chart for KRaft with TLS, monitoring and tests](https://github.com/jkroepke/helm-charts/pull/177) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (today)
 - [feat: render shortcodes as Markdown and add an optional llms-full.txt](https://github.com/dillonzq/LoveIt/pull/1203) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (1 day ago)
 - [feat(seo): write one linked JSON-LD @graph per page](https://github.com/dillonzq/LoveIt/pull/1202) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (1 day ago)
@@ -56,8 +58,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [fix(post): show that kubernetes.default.svc can be hijacked too](https://github.com/jkroepke/blog/pull/216) on [jkroepke/blog](https://github.com/jkroepke/blog) (3 days ago)
 - [Render GitHub Pages with okf-ingest instead of okf-generator](https://github.com/jkroepke/okf-crossplane-v2/pull/189) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (3 days ago)
 - [Index only packages our key signed, under their repository's name](https://github.com/podman-container-tools-community/distribution/pull/13) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (4 days ago)
-- [feat: verify package signatures and restrict package names per repository](https://github.com/jkroepke/release-pkg-index/pull/21) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (4 days ago)
-- [Try again when GitHub answers sync with a 5xx](https://github.com/podman-container-tools-community/containers-common/pull/5) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (4 days ago)
 
 #### ⭐ Recent Stars
 
