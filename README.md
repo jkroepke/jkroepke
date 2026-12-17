@@ -35,7 +35,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.4.0), 1 day ago) - Prometheus community Helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.5.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.5.0), today) - Prometheus community Helm charts
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.39.1](https://github.com/renovatebot/renovate/releases/tag/45.39.1), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 1 day ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 2 days ago) - 
