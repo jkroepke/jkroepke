@@ -35,19 +35,20 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.2](https://github.com/renovatebot/renovate/releases/tag/45.41.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.134](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.134), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([alertmanager-snmp-notifier-2.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/alertmanager-snmp-notifier-2.3.1), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.3](https://github.com/renovatebot/renovate/releases/tag/45.41.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.126](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.126), today) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.7.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.7.0), 1 day ago) - Prometheus community Helm charts
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 2 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 3 days ago) - 
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.1](https://github.com/ipitio/backage/releases/tag/v2026.12.1), 3 days ago) - Endpoint behind badges for GitHub Packages
 - [grafana/loki](https://github.com/grafana/loki) ([v4.0.0-rc.7](https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7), 4 days ago) - Like Prometheus, but for logs.
 - [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) ([v0.96.0](https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.96.0), 4 days ago) - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.0), 5 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 
 #### 🔨 My recent Pull Requests
 
+- [[kafka] Strimzi-inspired features: resize, NetworkPolicy, rack awareness, alerts, cert reload](https://github.com/jkroepke/helm-charts/pull/180) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (today)
 - [pdh: record and replay collector test fixtures](https://github.com/prometheus-community/windows_exporter/pull/2888) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
 - [[kafka] Manage topics, ACLs and client certificates](https://github.com/jkroepke/helm-charts/pull/178) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
 - [[kafka] Rework chart for KRaft with TLS, monitoring and tests](https://github.com/jkroepke/helm-charts/pull/177) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
@@ -57,7 +58,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [fix(post): note that ndots:1 does not protect internal names](https://github.com/jkroepke/blog/pull/217) on [jkroepke/blog](https://github.com/jkroepke/blog) (4 days ago)
 - [fix(post): show that kubernetes.default.svc can be hijacked too](https://github.com/jkroepke/blog/pull/216) on [jkroepke/blog](https://github.com/jkroepke/blog) (4 days ago)
 - [Render GitHub Pages with okf-ingest instead of okf-generator](https://github.com/jkroepke/okf-crossplane-v2/pull/189) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (4 days ago)
-- [Index only packages our key signed, under their repository's name](https://github.com/podman-container-tools-community/distribution/pull/13) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (5 days ago)
 
 #### ⭐ Recent Stars
 
