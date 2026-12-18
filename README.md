@@ -35,7 +35,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.1](https://github.com/renovatebot/renovate/releases/tag/45.41.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.2](https://github.com/renovatebot/renovate/releases/tag/45.41.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.126](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.126), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.7.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.7.0), 1 day ago) - Prometheus community Helm charts
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 2 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
@@ -44,7 +45,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [grafana/loki](https://github.com/grafana/loki) ([v4.0.0-rc.7](https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7), 4 days ago) - Like Prometheus, but for logs.
 - [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) ([v0.96.0](https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.96.0), 4 days ago) - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.0), 5 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.0), 5 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 
 #### 🔨 My recent Pull Requests
 
