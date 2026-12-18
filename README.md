@@ -35,9 +35,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.4](https://github.com/renovatebot/renovate/releases/tag/45.41.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.43.1](https://github.com/renovatebot/renovate/releases/tag/45.43.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.8.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.8.1), today) - Prometheus community Helm charts
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.134](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.134), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([alertmanager-snmp-notifier-2.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/alertmanager-snmp-notifier-2.3.1), today) - Prometheus community Helm charts
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.126](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.126), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 2 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
@@ -74,11 +74,11 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👯 Check out some of my recent followers
 
+- [magdielvillalonga-ops](https://github.com/magdielvillalonga-ops)
 - [Miladbr](https://github.com/Miladbr)
 - [blechschmidt](https://github.com/blechschmidt)
 - [fabian-schmitt](https://github.com/fabian-schmitt)
 - [lalet](https://github.com/lalet)
-- [pilotpirxie](https://github.com/pilotpirxie)
 
 #### 📜 Historical projects
 - [jkroepke/2Moons](https://github.com/jkroepke/2Moons) - First coding project. A browser game engine written in PHP
