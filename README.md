@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (today)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (3 days ago)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (4 days ago)
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (4 days ago)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
-- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (4 days ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (4 days ago)
+- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (1 day ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (2 days ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (2 days ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (4 days ago)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (5 days ago)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (5 days ago)
+- [podman-container-tools-community/.github](https://github.com/podman-container-tools-community/.github) - podman-container-tools-community (5 days ago)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (5 days ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.40.4](https://github.com/renovatebot/renovate/releases/tag/45.40.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.7.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.7.0), today) - Prometheus community Helm charts
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 1 day ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 2 days ago) - 
-- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.1](https://github.com/ipitio/backage/releases/tag/v2026.12.1), 2 days ago) - Endpoint behind badges for GitHub Packages
-- [grafana/loki](https://github.com/grafana/loki) ([v4.0.0-rc.7](https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7), 3 days ago) - Like Prometheus, but for logs.
-- [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) ([v0.96.0](https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.96.0), 3 days ago) - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.0), 4 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.0), 4 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) ([v2.0.0](https://github.com/podman-container-tools-community/netavark/releases/tag/v2.0.0), 4 days ago) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.1](https://github.com/renovatebot/renovate/releases/tag/45.41.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.126](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.126), today) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.7.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.7.0), 1 day ago) - Prometheus community Helm charts
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 2 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 3 days ago) - 
+- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.1](https://github.com/ipitio/backage/releases/tag/v2026.12.1), 3 days ago) - Endpoint behind badges for GitHub Packages
+- [grafana/loki](https://github.com/grafana/loki) ([v4.0.0-rc.7](https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7), 4 days ago) - Like Prometheus, but for logs.
+- [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) ([v0.96.0](https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.96.0), 4 days ago) - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.0](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.0), 5 days ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.0), 5 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 
 #### 🔨 My recent Pull Requests
 
-- [pdh: record and replay collector test fixtures](https://github.com/prometheus-community/windows_exporter/pull/2888) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
-- [[kafka] Manage topics, ACLs and client certificates](https://github.com/jkroepke/helm-charts/pull/178) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (today)
-- [[kafka] Rework chart for KRaft with TLS, monitoring and tests](https://github.com/jkroepke/helm-charts/pull/177) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (today)
-- [feat: render shortcodes as Markdown and add an optional llms-full.txt](https://github.com/dillonzq/LoveIt/pull/1203) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (1 day ago)
-- [feat(seo): write one linked JSON-LD @graph per page](https://github.com/dillonzq/LoveIt/pull/1202) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (1 day ago)
-- [chore(theme): update LoveIt to v0.4.4 and drop covered overrides](https://github.com/jkroepke/blog/pull/218) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
-- [fix(post): note that ndots:1 does not protect internal names](https://github.com/jkroepke/blog/pull/217) on [jkroepke/blog](https://github.com/jkroepke/blog) (3 days ago)
-- [fix(post): show that kubernetes.default.svc can be hijacked too](https://github.com/jkroepke/blog/pull/216) on [jkroepke/blog](https://github.com/jkroepke/blog) (3 days ago)
-- [Render GitHub Pages with okf-ingest instead of okf-generator](https://github.com/jkroepke/okf-crossplane-v2/pull/189) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (3 days ago)
-- [Index only packages our key signed, under their repository's name](https://github.com/podman-container-tools-community/distribution/pull/13) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (4 days ago)
+- [pdh: record and replay collector test fixtures](https://github.com/prometheus-community/windows_exporter/pull/2888) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
+- [[kafka] Manage topics, ACLs and client certificates](https://github.com/jkroepke/helm-charts/pull/178) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
+- [[kafka] Rework chart for KRaft with TLS, monitoring and tests](https://github.com/jkroepke/helm-charts/pull/177) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
+- [feat: render shortcodes as Markdown and add an optional llms-full.txt](https://github.com/dillonzq/LoveIt/pull/1203) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (2 days ago)
+- [feat(seo): write one linked JSON-LD @graph per page](https://github.com/dillonzq/LoveIt/pull/1202) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (2 days ago)
+- [chore(theme): update LoveIt to v0.4.4 and drop covered overrides](https://github.com/jkroepke/blog/pull/218) on [jkroepke/blog](https://github.com/jkroepke/blog) (2 days ago)
+- [fix(post): note that ndots:1 does not protect internal names](https://github.com/jkroepke/blog/pull/217) on [jkroepke/blog](https://github.com/jkroepke/blog) (4 days ago)
+- [fix(post): show that kubernetes.default.svc can be hijacked too](https://github.com/jkroepke/blog/pull/216) on [jkroepke/blog](https://github.com/jkroepke/blog) (4 days ago)
+- [Render GitHub Pages with okf-ingest instead of okf-generator](https://github.com/jkroepke/okf-crossplane-v2/pull/189) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (4 days ago)
+- [Index only packages our key signed, under their repository's name](https://github.com/podman-container-tools-community/distribution/pull/13) on [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) (5 days ago)
 
 #### ⭐ Recent Stars
 
