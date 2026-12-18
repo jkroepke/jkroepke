@@ -35,9 +35,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.4](https://github.com/renovatebot/renovate/releases/tag/45.41.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.134](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.134), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([alertmanager-snmp-notifier-2.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/alertmanager-snmp-notifier-2.3.1), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.3](https://github.com/renovatebot/renovate/releases/tag/45.41.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.126](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.126), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 2 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
