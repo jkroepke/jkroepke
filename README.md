@@ -35,8 +35,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.43.9](https://github.com/renovatebot/renovate/releases/tag/45.43.9), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.0), today) - Prometheus community Helm charts
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), today) - Collection of charts used in my projects
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.44.0](https://github.com/renovatebot/renovate/releases/tag/45.44.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), today) - A helm plugin that help manage secrets with Git workflow and store them anywhere
 - [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.3](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.3), 1 day ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.1](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.1), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
@@ -44,7 +45,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.127](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.127), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 3 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.4.0-weekly.425](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.4.0-weekly.425), 4 days ago) - 
 
 #### 🔨 My recent Pull Requests
 
