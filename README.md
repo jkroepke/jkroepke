@@ -35,7 +35,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.44.1](https://github.com/renovatebot/renovate/releases/tag/45.44.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.44.5](https://github.com/renovatebot/renovate/releases/tag/45.44.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), 1 day ago) - Collection of charts used in my projects
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), 1 day ago) - Prometheus community Helm charts
 - [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), 1 day ago) - A helm plugin that help manage secrets with Git workflow and store them anywhere
