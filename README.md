@@ -22,46 +22,46 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (today)
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (today)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
-- [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - A helm plugin that help manage secrets with Git workflow and store them anywhere (today)
-- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (1 day ago)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (3 days ago)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (5 days ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
+- [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - A helm plugin that help manage secrets with Git workflow and store them anywhere (1 day ago)
+- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (1 day ago)
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (2 days ago)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (2 days ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (4 days ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (6 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), today) - Collection of charts used in my projects
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.44.0](https://github.com/renovatebot/renovate/releases/tag/45.44.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), today) - A helm plugin that help manage secrets with Git workflow and store them anywhere
-- [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.3](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.3), 1 day ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.1](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.1), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.135](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.135), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.127](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.127), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 3 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.44.1](https://github.com/renovatebot/renovate/releases/tag/45.44.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), 1 day ago) - Collection of charts used in my projects
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), 1 day ago) - Prometheus community Helm charts
+- [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), 1 day ago) - A helm plugin that help manage secrets with Git workflow and store them anywhere
+- [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.3](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.3), 2 days ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.1](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.1), 2 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.135](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.135), 2 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.127](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.127), 2 days ago) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), 2 days ago) - Github Action for installing vals (https://github.com/getsops/sops)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 4 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 
 #### 🔨 My recent Pull Requests
 
-- [Merge the trunk upgrade only when Trunk Check passes](https://github.com/jkroepke/lens-extension-certificate-info/pull/488) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (today)
-- [Exempt electron from pnpm's minimumReleaseAge, as Freelens does](https://github.com/jkroepke/lens-extension-certificate-info/pull/486) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (today)
-- [Fix shellcheck findings in workflows](https://github.com/jkroepke/lens-extension-certificate-info/pull/485) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (today)
-- [fix(ui): keep the profile selector open until the user picks a profile](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1362) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(release): do not package plugin tarballs into themselves](https://github.com/jkroepke/helm-secrets/pull/958) on [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) (today)
-- [Recommend crun instead of crun or runc](https://github.com/podman-container-tools-community/buildah/pull/63) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (1 day ago)
-- [Require crun instead of crun or runc](https://github.com/podman-container-tools-community/podman/pull/60) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (1 day ago)
-- [[ci] Allow diff workflow to run for new charts](https://github.com/jkroepke/helm-charts/pull/183) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
-- [[kafka] Setup chart](https://github.com/jkroepke/helm-charts/pull/182) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (1 day ago)
-- [Attest images twice, window per major](https://github.com/podman-container-tools-community/skopeo/pull/68) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (1 day ago)
+- [Merge the trunk upgrade only when Trunk Check passes](https://github.com/jkroepke/lens-extension-certificate-info/pull/488) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (1 day ago)
+- [Exempt electron from pnpm's minimumReleaseAge, as Freelens does](https://github.com/jkroepke/lens-extension-certificate-info/pull/486) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (1 day ago)
+- [Fix shellcheck findings in workflows](https://github.com/jkroepke/lens-extension-certificate-info/pull/485) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (1 day ago)
+- [fix(ui): keep the profile selector open until the user picks a profile](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1362) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
+- [fix(release): do not package plugin tarballs into themselves](https://github.com/jkroepke/helm-secrets/pull/958) on [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) (1 day ago)
+- [Recommend crun instead of crun or runc](https://github.com/podman-container-tools-community/buildah/pull/63) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (2 days ago)
+- [Require crun instead of crun or runc](https://github.com/podman-container-tools-community/podman/pull/60) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (2 days ago)
+- [[ci] Allow diff workflow to run for new charts](https://github.com/jkroepke/helm-charts/pull/183) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (2 days ago)
+- [[kafka] Setup chart](https://github.com/jkroepke/helm-charts/pull/182) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (2 days ago)
+- [Attest images twice, window per major](https://github.com/podman-container-tools-community/skopeo/pull/68) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (2 days ago)
 
 #### ⭐ Recent Stars
 
-- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (1 week ago)
+- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (2 weeks ago)
 - [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (1 month ago)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (1 month ago)
