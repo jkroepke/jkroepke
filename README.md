@@ -22,7 +22,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (2 days ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (today)
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (2 days ago)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
@@ -35,16 +35,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.44.5](https://github.com/renovatebot/renovate/releases/tag/45.44.5), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.47.1](https://github.com/renovatebot/renovate/releases/tag/45.47.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [grafana/loki](https://github.com/grafana/loki) ([v3.6.24](https://github.com/grafana/loki/releases/tag/v3.6.24), today) - Like Prometheus, but for logs.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), today) - Prometheus community Helm charts
+- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.56.0](https://github.com/zitadel/oidc/releases/tag/v3.56.0), today) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), 2 days ago) - Collection of charts used in my projects
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), 2 days ago) - Prometheus community Helm charts
 - [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), 2 days ago) - A helm plugin that help manage secrets with Git workflow and store them anywhere
 - [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.3](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.3), 3 days ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.1](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.1), 3 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.135](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.135), 3 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.127](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.127), 3 days ago) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.95](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.95), 3 days ago) - Github Action for installing vals (https://github.com/getsops/sops)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.4](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.4), 5 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 
 #### 🔨 My recent Pull Requests
 
