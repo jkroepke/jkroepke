@@ -10,7 +10,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🌱 My current projects
 - [⭐️ 2047 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 537 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 538 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -22,32 +22,34 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (today)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (today)
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (2 days ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (2 days ago)
 - [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - A helm plugin that help manage secrets with Git workflow and store them anywhere (2 days ago)
 - [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (2 days ago)
 - [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (3 days ago)
 - [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (3 days ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (5 days ago)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 week ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.47.1](https://github.com/renovatebot/renovate/releases/tag/45.47.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.47.3](https://github.com/renovatebot/renovate/releases/tag/45.47.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) ([sveltos-crds-1.19.0](https://github.com/projectsveltos/helm-charts/releases/tag/sveltos-crds-1.19.0), today) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy.
+- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.15.1](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.15.1), today) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
+- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.22](https://github.com/Homebrew/brew/releases/tag/7.0.22), today) - 🍺 The Package Manager for Everywhere
 - [grafana/loki](https://github.com/grafana/loki) ([v3.6.24](https://github.com/grafana/loki/releases/tag/v3.6.24), today) - Like Prometheus, but for logs.
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), today) - Prometheus community Helm charts
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.56.0](https://github.com/zitadel/oidc/releases/tag/v3.56.0), today) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), 2 days ago) - Collection of charts used in my projects
 - [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), 2 days ago) - A helm plugin that help manage secrets with Git workflow and store them anywhere
 - [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.3](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.3), 3 days ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.1](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.1), 3 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.135](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.135), 3 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.127](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.127), 3 days ago) - Github Action for installing vals (https://github.com/helmfile/vals)
 
 #### 🔨 My recent Pull Requests
 
+- [chore(theme): update LoveIt to master 7d80b2e and drop covered overrides](https://github.com/jkroepke/blog/pull/223) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat(cookieconsent): add an opt-in mode that loads analytics only after consent](https://github.com/dillonzq/LoveIt/pull/1208) on [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) (today)
 - [Merge the trunk upgrade only when Trunk Check passes](https://github.com/jkroepke/lens-extension-certificate-info/pull/488) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (2 days ago)
 - [Exempt electron from pnpm's minimumReleaseAge, as Freelens does](https://github.com/jkroepke/lens-extension-certificate-info/pull/486) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (2 days ago)
 - [Fix shellcheck findings in workflows](https://github.com/jkroepke/lens-extension-certificate-info/pull/485) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (2 days ago)
@@ -56,8 +58,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [Recommend crun instead of crun or runc](https://github.com/podman-container-tools-community/buildah/pull/63) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (3 days ago)
 - [Require crun instead of crun or runc](https://github.com/podman-container-tools-community/podman/pull/60) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (3 days ago)
 - [[ci] Allow diff workflow to run for new charts](https://github.com/jkroepke/helm-charts/pull/183) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (3 days ago)
-- [[kafka] Setup chart](https://github.com/jkroepke/helm-charts/pull/182) on [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) (3 days ago)
-- [Attest images twice, window per major](https://github.com/podman-container-tools-community/skopeo/pull/68) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (3 days ago)
 
 #### ⭐ Recent Stars
 
