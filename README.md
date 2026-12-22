@@ -9,8 +9,8 @@ In my free time, I'm going to support and maintain opensource projects. I have a
 I like the challenge of code somewhat in a programming language without knowing how to do it exactly correctly. That's one of the reasons why my projects are written in different languages.
 
 #### 🌱 My current projects
-- [⭐️ 2047 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 538 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 2048 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
+- [⭐️ 539 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -35,12 +35,12 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.47.6](https://github.com/renovatebot/renovate/releases/tag/45.47.6), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-ipmi-exporter-0.9.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-ipmi-exporter-0.9.2), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.48.4](https://github.com/renovatebot/renovate/releases/tag/45.48.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) ([sveltos-crds-1.19.0](https://github.com/projectsveltos/helm-charts/releases/tag/sveltos-crds-1.19.0), 1 day ago) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy.
 - [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.15.1](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.15.1), 1 day ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
 - [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.22](https://github.com/Homebrew/brew/releases/tag/7.0.22), 1 day ago) - 🍺 The Package Manager for Everywhere
 - [grafana/loki](https://github.com/grafana/loki) ([v3.6.24](https://github.com/grafana/loki/releases/tag/v3.6.24), 1 day ago) - Like Prometheus, but for logs.
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), 1 day ago) - Prometheus community Helm charts
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.56.0](https://github.com/zitadel/oidc/releases/tag/v3.56.0), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), 3 days ago) - Collection of charts used in my projects
 - [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) ([v4.7.12](https://github.com/jkroepke/helm-secrets/releases/tag/v4.7.12), 3 days ago) - A helm plugin that help manage secrets with Git workflow and store them anywhere
