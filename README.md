@@ -35,7 +35,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.49.5](https://github.com/renovatebot/renovate/releases/tag/45.49.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.49.6](https://github.com/renovatebot/renovate/releases/tag/45.49.6), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) ([v1.46.1](https://github.com/podman-container-tools-community/buildah/releases/tag/v1.46.1), today) - Community maintained binary distribution of podman-container-tools/buildah
 - [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) ([v6.2.1](https://github.com/podman-container-tools-community/podman/releases/tag/v6.2.1), today) - Community maintained binary distribution of podman-container-tools/podman
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.2](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.2), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
@@ -48,16 +48,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [fix(installer): only let administrators change settings of an installed package](https://github.com/prometheus-community/windows_exporter/pull/2896) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
+- [fix(installer): support special characters in the install folder](https://github.com/prometheus-community/windows_exporter/pull/2895) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
+- [docs: describe which files and endpoints to protect](https://github.com/prometheus-community/windows_exporter/pull/2894) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
+- [ci: build the release executables without the Go cache](https://github.com/prometheus-community/windows_exporter/pull/2893) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
+- [fix: check element counts returned by Windows against the buffer size](https://github.com/prometheus-community/windows_exporter/pull/2892) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
 - [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/containers-common/pull/6) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
 - [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/aardvark-dns/pull/8) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
 - [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/netavark/pull/8) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
 - [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/podman/pull/62) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
 - [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/buildah/pull/65) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
-- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/skopeo/pull/70) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (today)
-- [chore(theme): update LoveIt to master a25a9eb with the PhotoSwipe lightbox](https://github.com/jkroepke/blog/pull/224) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [fix(openvpn): reject END lines in client config files](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1378) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(oauth2): warn when the GitHub provider accepts every account](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1377) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(openvpn): deny client events with duplicate security env variables](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1374) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
 
 #### ⭐ Recent Stars
 
