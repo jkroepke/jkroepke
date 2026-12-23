@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (today)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (today)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (3 days ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.49.3](https://github.com/renovatebot/renovate/releases/tag/45.49.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.1](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.1), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.2](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.2), today) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) ([projectsveltos-1.19.1](https://github.com/projectsveltos/helm-charts/releases/tag/projectsveltos-1.19.1), today) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy.
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.3](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.3), today) - Prometheus community Helm charts
-- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.15.1](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.15.1), 1 day ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
-- [Homebrew/brew](https://github.com/Homebrew/brew) ([7.0.22](https://github.com/Homebrew/brew/releases/tag/7.0.22), 1 day ago) - 🍺 The Package Manager for Everywhere
-- [grafana/loki](https://github.com/grafana/loki) ([v3.6.24](https://github.com/grafana/loki/releases/tag/v3.6.24), 1 day ago) - Like Prometheus, but for logs.
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.56.0](https://github.com/zitadel/oidc/releases/tag/v3.56.0), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([kafka-1.0.0](https://github.com/jkroepke/helm-charts/releases/tag/kafka-1.0.0), 3 days ago) - Collection of charts used in my projects
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.49.5](https://github.com/renovatebot/renovate/releases/tag/45.49.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) ([v1.46.1](https://github.com/podman-container-tools-community/buildah/releases/tag/v1.46.1), today) - Community maintained binary distribution of podman-container-tools/buildah
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) ([v6.2.1](https://github.com/podman-container-tools-community/podman/releases/tag/v6.2.1), today) - Community maintained binary distribution of podman-container-tools/podman
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.2](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.2), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.4](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.4), today) - Prometheus community Helm charts
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.2](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.2), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
+- [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) ([projectsveltos-1.19.1](https://github.com/projectsveltos/helm-charts/releases/tag/projectsveltos-1.19.1), 1 day ago) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy.
+- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.15.1](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.15.1), 2 days ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
+- [grafana/loki](https://github.com/grafana/loki) ([v3.6.24](https://github.com/grafana/loki/releases/tag/v3.6.24), 2 days ago) - Like Prometheus, but for logs.
+- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.56.0](https://github.com/zitadel/oidc/releases/tag/v3.56.0), 2 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 
 #### 🔨 My recent Pull Requests
 
-- [fix(openvpn): deny client events with duplicate security env variables](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1374) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(openvpn): reserve env-filter on the pass-through](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1373) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(openvpn): parse pass-through command names like OpenVPN](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1372) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix(openvpn): ignore CR_RESPONSE and unknown client events](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1371) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
-- [fix: index page with apk packages, refuse revoked package keys](https://github.com/jkroepke/release-pkg-index/pull/24) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [Delete image versions no tag needs anymore](https://github.com/podman-container-tools-community/skopeo/pull/69) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (today)
-- [Delete image versions no tag needs anymore](https://github.com/podman-container-tools-community/buildah/pull/64) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
-- [Delete image versions no tag needs anymore](https://github.com/podman-container-tools-community/podman/pull/61) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
-- [fix: close bypasses of the package checks, fail when they leave no package](https://github.com/jkroepke/release-pkg-index/pull/23) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
-- [fix(openvpn): send override-username without validate-user or enforce-unique-user](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1365) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/containers-common/pull/6) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
+- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/aardvark-dns/pull/8) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
+- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/netavark/pull/8) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
+- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/podman/pull/62) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
+- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/buildah/pull/65) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
+- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/skopeo/pull/70) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (today)
+- [chore(theme): update LoveIt to master a25a9eb with the PhotoSwipe lightbox](https://github.com/jkroepke/blog/pull/224) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [fix(openvpn): reject END lines in client config files](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1378) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(oauth2): warn when the GitHub provider accepts every account](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1377) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(openvpn): deny client events with duplicate security env variables](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1374) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
 
 #### ⭐ Recent Stars
 
