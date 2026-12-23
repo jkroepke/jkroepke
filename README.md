@@ -22,20 +22,22 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (today)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (today)
 - [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
 - [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (today)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (today)
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (today)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (2 days ago)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.49.6](https://github.com/renovatebot/renovate/releases/tag/45.49.6), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.49.9](https://github.com/renovatebot/renovate/releases/tag/45.49.9), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [losisin/helm-values-schema-json](https://github.com/losisin/helm-values-schema-json) ([v3.0.0](https://github.com/losisin/helm-values-schema-json/releases/tag/v3.0.0), today) - Helm plugin for generating values.schema.json from multiple values files
+- [freelensapp/freelens-fluxcd-extension](https://github.com/freelensapp/freelens-fluxcd-extension) ([v6.3.0](https://github.com/freelensapp/freelens-fluxcd-extension/releases/tag/v6.3.0), today) - Freelens FluxCD extension
 - [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) ([v1.46.1](https://github.com/podman-container-tools-community/buildah/releases/tag/v1.46.1), today) - Community maintained binary distribution of podman-container-tools/buildah
 - [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) ([v6.2.1](https://github.com/podman-container-tools-community/podman/releases/tag/v6.2.1), today) - Community maintained binary distribution of podman-container-tools/podman
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.2](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.2), today) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
@@ -43,21 +45,19 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.2](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.2), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 - [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) ([projectsveltos-1.19.1](https://github.com/projectsveltos/helm-charts/releases/tag/projectsveltos-1.19.1), 1 day ago) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy.
 - [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) ([v3.15.1](https://github.com/eudi-dev/eudi-dev/releases/tag/v3.15.1), 2 days ago) - Web/CLI testing wallet for the EUDI ecosystem. No phone required.
-- [grafana/loki](https://github.com/grafana/loki) ([v3.6.24](https://github.com/grafana/loki/releases/tag/v3.6.24), 2 days ago) - Like Prometheus, but for logs.
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.56.0](https://github.com/zitadel/oidc/releases/tag/v3.56.0), 2 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 
 #### 🔨 My recent Pull Requests
 
+- [chore(theme): update LoveIt to master 4b6eba2 and use its cookie consent](https://github.com/jkroepke/blog/pull/225) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [Remove optional catalog log.md](https://github.com/jkroepke/okf-crossplane-v2/pull/193) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
+- [fix(plugin): stop blocking OpenVPN on slow answers, write auth files safely](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1381) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(openvpn): only decide the client a sign-in link was issued for](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1380) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
+- [fix(openvpn): check every line sent to the management interface](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1379) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (today)
 - [fix(installer): only let administrators change settings of an installed package](https://github.com/prometheus-community/windows_exporter/pull/2896) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
 - [fix(installer): support special characters in the install folder](https://github.com/prometheus-community/windows_exporter/pull/2895) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
 - [docs: describe which files and endpoints to protect](https://github.com/prometheus-community/windows_exporter/pull/2894) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
 - [ci: build the release executables without the Go cache](https://github.com/prometheus-community/windows_exporter/pull/2893) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
 - [fix: check element counts returned by Windows against the buffer size](https://github.com/prometheus-community/windows_exporter/pull/2892) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
-- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/containers-common/pull/6) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
-- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/aardvark-dns/pull/8) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
-- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/netavark/pull/8) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
-- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/podman/pull/62) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
-- [Try reads again when GitHub answers with a 5xx](https://github.com/podman-container-tools-community/buildah/pull/65) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
 
 #### ⭐ Recent Stars
 
