@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (today)
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 day ago)
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (1 day ago)
+- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 day ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 day ago)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (1 day ago)
-- [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - See expire date from certificates inside kubernetes secrets. (1 day ago)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (1 day ago)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.50.0](https://github.com/renovatebot/renovate/releases/tag/45.50.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.50.3](https://github.com/renovatebot/renovate/releases/tag/45.50.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v1.27.0](https://github.com/jkroepke/tabernetes/releases/tag/v1.27.0), today) - Kubernetes in Webassembly.
+- [losisin/helm-values-schema-json](https://github.com/losisin/helm-values-schema-json) ([v3.0.1](https://github.com/losisin/helm-values-schema-json/releases/tag/v3.0.1), today) - Helm plugin for generating values.schema.json from multiple values files
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([helm-loki-7.8.0](https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0), 1 day ago) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.5](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.5), 1 day ago) - Prometheus community Helm charts
-- [losisin/helm-values-schema-json](https://github.com/losisin/helm-values-schema-json) ([v3.0.0](https://github.com/losisin/helm-values-schema-json/releases/tag/v3.0.0), 1 day ago) - Helm plugin for generating values.schema.json from multiple values files
 - [freelensapp/freelens-fluxcd-extension](https://github.com/freelensapp/freelens-fluxcd-extension) ([v6.3.0](https://github.com/freelensapp/freelens-fluxcd-extension/releases/tag/v6.3.0), 1 day ago) - Freelens FluxCD extension
 - [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) ([v1.46.1](https://github.com/podman-container-tools-community/buildah/releases/tag/v1.46.1), 1 day ago) - Community maintained binary distribution of podman-container-tools/buildah
 - [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) ([v6.2.1](https://github.com/podman-container-tools-community/podman/releases/tag/v6.2.1), 1 day ago) - Community maintained binary distribution of podman-container-tools/podman
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) ([v1.2.2](https://github.com/jkroepke/release-pkg-index/releases/tag/v1.2.2), 1 day ago) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages.
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.4.2](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.4.2), 2 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [projectsveltos/helm-charts](https://github.com/projectsveltos/helm-charts) ([projectsveltos-1.19.1](https://github.com/projectsveltos/helm-charts/releases/tag/projectsveltos-1.19.1), 2 days ago) - Sveltos is tool for managing Kubernetes add-ons in tens of clusters. Support for ClusterAPI powered clusters and helm charts. Sveltos has built-in support for multi-tenancy.
 
 #### 🔨 My recent Pull Requests
 
+- [chore: serialise only the release job of CI](https://github.com/jkroepke/tabernetes/pull/60) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: Kubernetes v1.38.0 and other dependency updates](https://github.com/jkroepke/tabernetes/pull/59) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: npm package with a typed API](https://github.com/jkroepke/tabernetes/pull/58) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: show the version, the project link and the author in help](https://github.com/jkroepke/tabernetes/pull/57) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [chore: update the HostProcess base image to 2.0.0](https://github.com/prometheus-community/windows_exporter/pull/2897) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (today)
 - [Retire the extension in favor of Freelens 2.1](https://github.com/jkroepke/lens-extension-certificate-info/pull/489) on [jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) (1 day ago)
 - [chore(theme): update LoveIt to master 4b6eba2 and use its cookie consent](https://github.com/jkroepke/blog/pull/225) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
 - [Remove optional catalog log.md](https://github.com/jkroepke/okf-crossplane-v2/pull/193) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (1 day ago)
 - [fix(plugin): stop blocking OpenVPN on slow answers, write auth files safely](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1381) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
 - [fix(openvpn): only decide the client a sign-in link was issued for](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1380) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
-- [fix(openvpn): check every line sent to the management interface](https://github.com/jkroepke/openvpn-auth-oauth2/pull/1379) on [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) (1 day ago)
-- [fix(installer): only let administrators change settings of an installed package](https://github.com/prometheus-community/windows_exporter/pull/2896) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
-- [fix(installer): support special characters in the install folder](https://github.com/prometheus-community/windows_exporter/pull/2895) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
-- [docs: describe which files and endpoints to protect](https://github.com/prometheus-community/windows_exporter/pull/2894) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
 
 #### ⭐ Recent Stars
 
