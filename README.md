@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
-- [jkroepke/webtux](https://github.com/jkroepke/webtux) - Linux compiled to WebAssembly: runs unmodified arm64 container images in a browser tab. (today)
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
+- [jkroepke/webtux](https://github.com/jkroepke/webtux) - Linux compiled to WebAssembly: runs unmodified arm64 container images in a browser tab. (today)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
 - [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (2 days ago)
 - [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (2 days ago)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (2 days ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (2 days ago)
 - [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (2 days ago)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.52.0](https://github.com/renovatebot/renovate/releases/tag/45.52.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.53.0](https://github.com/renovatebot/renovate/releases/tag/45.53.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v2.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v2.2.0), today) - Kubernetes in Webassembly.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-operator-admission-webhook-0.50.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-operator-admission-webhook-0.50.2), today) - Prometheus community Helm charts
+- [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.4](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.4), today) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.137](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.137), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v1.30.0](https://github.com/jkroepke/tabernetes/releases/tag/v1.30.0), today) - Kubernetes in Webassembly.
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.128](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.128), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.98](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.98), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.7.1](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.7.1), today) - Collection of charts used in my projects
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.5](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.5), 1 day ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 - [losisin/helm-values-schema-json](https://github.com/losisin/helm-values-schema-json) ([v3.0.1](https://github.com/losisin/helm-values-schema-json/releases/tag/v3.0.1), 1 day ago) - Helm plugin for generating values.schema.json from multiple values files
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([helm-loki-7.8.0](https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0), 2 days ago) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.5](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.5), 2 days ago) - Prometheus community Helm charts
 
 #### 🔨 My recent Pull Requests
 
-- [chore: prototype pods with 2 or 4 CPU cores](https://github.com/jkroepke/tabernetes/pull/78) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: put the pod runtime behind an API of its own](https://github.com/jkroepke/tabernetes/pull/77) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: compile the remaining vector code of the pod CPU, fix LDAPUR](https://github.com/jkroepke/tabernetes/pull/76) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: join --here starts a real node in the tab](https://github.com/jkroepke/tabernetes/pull/75) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: a kernel for a Kubernetes node](https://github.com/jkroepke/linux/pull/1) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
-- [feat(tabernetes): pods run on our own kernel (v1.30.0)](https://github.com/jkroepke/blog/pull/233) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [chore: build, test and lint on its own](https://github.com/jkroepke/webtux/pull/2) on [jkroepke/webtux](https://github.com/jkroepke/webtux) (today)
-- [feat(tabernetes): support releases with the new pod kernel](https://github.com/jkroepke/blog/pull/228) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [chore: set up the repository like tabernetes](https://github.com/jkroepke/webtux/pull/1) on [jkroepke/webtux](https://github.com/jkroepke/webtux) (today)
-- [fix: connections to a pod no longer hang after ~150 in a minute](https://github.com/jkroepke/tabernetes/pull/73) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: what the modules of the pod CPU wait for, and tools to measure it](https://github.com/jkroepke/tabernetes/pull/91) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: persistent volumes read on demand, written files copied less](https://github.com/jkroepke/tabernetes/pull/90) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [tabfs: a store of the host per mount, pages in batches](https://github.com/jkroepke/linux/pull/3) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
+- [fix: pods on two Docker nodes reach each other](https://github.com/jkroepke/tabernetes/pull/89) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: 11 % less to download, and jkroepke in the kernel version](https://github.com/jkroepke/tabernetes/pull/88) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: Alpine instead of Debian in the node image](https://github.com/jkroepke/tabernetes/pull/87) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: start the node of join --here before its image is complete](https://github.com/jkroepke/tabernetes/pull/86) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: the prompt a second sooner with Go 1.28, a third less CPU on an idle page](https://github.com/jkroepke/tabernetes/pull/85) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: an error in the worker of a pod does not end the control plane](https://github.com/jkroepke/tabernetes/pull/84) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [wasm: clean dmesg on a node, and jkroepke in the kernel version](https://github.com/jkroepke/linux/pull/2) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
 
 #### ⭐ Recent Stars
 
