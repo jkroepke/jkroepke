@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jan-Otto Kr&#246;pke&#39;s GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 3312, Total Commits  (last year) : 2482, Total PRs: 3701, Total Issues: 1056, Contributed to (last year): 92</desc>
+        <desc id="descId">Total Stars Earned: 3312, Total Commits  (last year) : 2504, Total PRs: 3723, Total Issues: 1056, Contributed to (last year): 93</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 1.5634163433292483;
+        stroke-dashoffset: 1.5608718990150725;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >92</text>
+      >93</text>
     </g>
   </g>
     </svg>
