@@ -35,7 +35,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.54.4](https://github.com/renovatebot/renovate/releases/tag/45.54.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), today) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.54.6](https://github.com/renovatebot/renovate/releases/tag/45.54.6), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 1 day ago) - Collection of charts used in my projects
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.4.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.4.1), 1 day ago) - Prometheus community Helm charts
@@ -44,20 +45,19 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.137](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.137), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.128](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.128), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.98](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.98), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) ([v0.4.5](https://github.com/dillonzq/LoveIt/releases/tag/v0.4.5), 2 days ago) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme
 
 #### 🔨 My recent Pull Requests
 
-- [wasm: RAM on demand, a memory limit that can change, OOM ends the container](https://github.com/jkroepke/linux/pull/4) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
-- [feat: jq, sed, awk, watch, scripts and kubectl diff in the terminal](https://github.com/jkroepke/tabernetes/pull/112) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: fetch and open addresses of the cluster from the npm package](https://github.com/jkroepke/tabernetes/pull/111) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: two results of the pod CPU that differed between a JIT module and the interpreter](https://github.com/jkroepke/tabernetes/pull/110) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: compile a page of pod code again after twice the jumps, not four times](https://github.com/jkroepke/tabernetes/pull/109) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: drop files on the terminal, open Gateway API hosts with proxy](https://github.com/jkroepke/tabernetes/pull/108) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [feat: LoadBalancer Services, NodePorts and curl in the tab](https://github.com/jkroepke/tabernetes/pull/107) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [fix: a bail in the middle of a block no longer makes the next entry a bail site](https://github.com/jkroepke/tabernetes/pull/106) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [feat(tabernetes): mirrors for quay.io and registry.k8s.io](https://github.com/jkroepke/blog/pull/238) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
-- [feat: webhooks, kubectl top and autoscaling work in the tab](https://github.com/jkroepke/tabernetes/pull/105) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [feat: the index service deletes what nobody asks for](https://github.com/jkroepke/tabernetes/pull/124) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat(tabernetes): start pods before their whole image is there](https://github.com/jkroepke/blog/pull/239) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat: the web UIs of add-ons work behind proxy](https://github.com/jkroepke/tabernetes/pull/123) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [build: add binaries and images for arm/v7](https://github.com/grafana-community/grafana-sidecar/pull/13) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: report failures as Kubernetes Events](https://github.com/grafana-community/grafana-sidecar/pull/12) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: the terminal on a phone, and links that bring commands](https://github.com/jkroepke/tabernetes/pull/122) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: set the admin password that Grafana is configured with](https://github.com/grafana-community/grafana-sidecar/pull/9) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: support the alerting API and other organizations](https://github.com/grafana-community/grafana-sidecar/pull/8) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: send dashboards to the API and download them](https://github.com/grafana-community/grafana-sidecar/pull/7) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: apply manifests and Git Sync repositories through the API of Grafana](https://github.com/grafana-community/grafana-sidecar/pull/6) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
 
 #### ⭐ Recent Stars
 
