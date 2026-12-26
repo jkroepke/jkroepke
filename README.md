@@ -9,8 +9,8 @@ In my free time, I'm going to support and maintain opensource projects. I have a
 I like the challenge of code somewhat in a programming language without knowing how to do it exactly correctly. That's one of the reasons why my projects are written in different languages.
 
 #### 🌱 My current projects
-- [⭐️ 2048 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 539 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 2049 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
+- [⭐️ 538 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -22,24 +22,24 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (today)
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (1 day ago)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
 - [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (1 day ago)
 - [jkroepke/webtux](https://github.com/jkroepke/webtux) - Linux compiled to WebAssembly: runs unmodified arm64 container images in a browser tab. (1 day ago)
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (1 day ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
-- [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (3 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.11.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.0), today) - Prometheus community Helm charts
 - [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), today) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.54.6](https://github.com/renovatebot/renovate/releases/tag/45.54.6), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 1 day ago) - Collection of charts used in my projects
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.4.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.4.1), 1 day ago) - Prometheus community Helm charts
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v2.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v2.2.0), 1 day ago) - Kubernetes in Webassembly.
 - [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.4](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.4), 1 day ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.137](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.137), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
@@ -48,16 +48,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
-- [feat: the index service deletes what nobody asks for](https://github.com/jkroepke/tabernetes/pull/124) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat(tabernetes): start pods before their whole image is there](https://github.com/jkroepke/blog/pull/239) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [feat: the web UIs of add-ons work behind proxy](https://github.com/jkroepke/tabernetes/pull/123) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [build: add binaries and images for arm/v7](https://github.com/grafana-community/grafana-sidecar/pull/13) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: report failures as Kubernetes Events](https://github.com/grafana-community/grafana-sidecar/pull/12) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: the terminal on a phone, and links that bring commands](https://github.com/jkroepke/tabernetes/pull/122) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: set the admin password that Grafana is configured with](https://github.com/grafana-community/grafana-sidecar/pull/9) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: support the alerting API and other organizations](https://github.com/grafana-community/grafana-sidecar/pull/8) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: send dashboards to the API and download them](https://github.com/grafana-community/grafana-sidecar/pull/7) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: apply manifests and Git Sync repositories through the API of Grafana](https://github.com/grafana-community/grafana-sidecar/pull/6) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: faster CRC32 in pods](https://github.com/jkroepke/tabernetes/pull/134) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: Kubernetes clients, WebSockets and streams for the npm package](https://github.com/jkroepke/tabernetes/pull/133) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: turn off address randomization in pods](https://github.com/jkroepke/tabernetes/pull/132) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: faster AES and SHA in pods](https://github.com/jkroepke/tabernetes/pull/131) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [Add function-kro custom XR conditions](https://github.com/jkroepke/okf-crossplane-v2/pull/202) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
+- [Add function-kro context values in CEL](https://github.com/jkroepke/okf-crossplane-v2/pull/201) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
+- [Add function-kro Graph input and refresh to v0.5.1](https://github.com/jkroepke/okf-crossplane-v2/pull/200) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
+- [Add function-environment-configs response TTL](https://github.com/jkroepke/okf-crossplane-v2/pull/199) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
+- [Add EnvironmentConfig selection by environment value](https://github.com/jkroepke/okf-crossplane-v2/pull/198) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
+- [Correct xrd convert JSON Schema output for CLI v2.5.1](https://github.com/jkroepke/okf-crossplane-v2/pull/197) on [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) (today)
 
 #### ⭐ Recent Stars
 
