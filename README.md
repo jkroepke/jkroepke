@@ -22,46 +22,46 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (today)
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (today)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (1 day ago)
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (1 day ago)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (1 day ago)
-- [jkroepke/webtux](https://github.com/jkroepke/webtux) - Linux compiled to WebAssembly: runs unmodified arm64 container images in a browser tab. (1 day ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (1 day ago)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (1 day ago)
+- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 day ago)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (2 days ago)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (2 days ago)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Collection of charts used in my projects (2 days ago)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (2 days ago)
+- [jkroepke/webtux](https://github.com/jkroepke/webtux) - Linux compiled to WebAssembly: runs unmodified arm64 container images in a browser tab. (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-vicare-exporter-0.2.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-vicare-exporter-0.2.0), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.55.0](https://github.com/renovatebot/renovate/releases/tag/45.55.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), today) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
-- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 1 day ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 1 day ago) - Collection of charts used in my projects
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v2.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v2.2.0), 1 day ago) - Kubernetes in Webassembly.
-- [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.4](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.4), 1 day ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.137](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.137), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.128](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.128), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.98](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.98), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-anker-solix-exporter-0.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-anker-solix-exporter-0.1.0), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.55.0](https://github.com/renovatebot/renovate/releases/tag/45.55.0), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), 1 day ago) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
+- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 2 days ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
+- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 2 days ago) - Collection of charts used in my projects
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v2.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v2.2.0), 2 days ago) - Kubernetes in Webassembly.
+- [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.4](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.4), 2 days ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.137](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.137), 2 days ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.128](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.128), 2 days ago) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.98](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.98), 2 days ago) - Github Action for installing vals (https://github.com/getsops/sops)
 
 #### 🔨 My recent Pull Requests
 
-- [chore: remove dead code and outdated notes](https://github.com/jkroepke/tabernetes/pull/138) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: several CPU cores and 4 GB of memory for the real node in a tab](https://github.com/jkroepke/tabernetes/pull/137) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: JIT code for the vector instructions of NumPy, image codecs, Java and Node.js](https://github.com/jkroepke/tabernetes/pull/136) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [wasm: several CPUs for the kernel of a node](https://github.com/jkroepke/linux/pull/5) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
-- [fix: npm package license is MIT AND GPL-2.0-only](https://github.com/jkroepke/tabernetes/pull/135) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore(theme): update LoveIt to master 8feff9e and drop Dart Sass](https://github.com/jkroepke/blog/pull/240) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [fix: resolve the findings of the review](https://github.com/grafana-community/grafana-sidecar/pull/14) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: faster CRC32 in pods](https://github.com/jkroepke/tabernetes/pull/134) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: Kubernetes API, WebSockets and streams for the npm package](https://github.com/jkroepke/tabernetes/pull/133) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: turn off address randomization in pods](https://github.com/jkroepke/tabernetes/pull/132) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [wasm: fix crashes at the start of programs; tabfs: capabilities and mapped owners](https://github.com/jkroepke/linux/pull/6) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
+- [chore: remove dead code and outdated notes](https://github.com/jkroepke/tabernetes/pull/138) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [feat: several CPU cores and 4 GB of memory for the real node in a tab](https://github.com/jkroepke/tabernetes/pull/137) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [feat: JIT code for the vector instructions of NumPy, image codecs, Java and Node.js](https://github.com/jkroepke/tabernetes/pull/136) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [wasm: several CPUs for the kernel of a node](https://github.com/jkroepke/linux/pull/5) on [jkroepke/linux](https://github.com/jkroepke/linux) (1 day ago)
+- [fix: npm package license is MIT AND GPL-2.0-only](https://github.com/jkroepke/tabernetes/pull/135) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [chore(theme): update LoveIt to master 8feff9e and drop Dart Sass](https://github.com/jkroepke/blog/pull/240) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
+- [fix: resolve the findings of the review](https://github.com/grafana-community/grafana-sidecar/pull/14) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (1 day ago)
+- [feat: faster CRC32 in pods](https://github.com/jkroepke/tabernetes/pull/134) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
+- [feat: Kubernetes API, WebSockets and streams for the npm package](https://github.com/jkroepke/tabernetes/pull/133) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 
 #### ⭐ Recent Stars
 
-- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (2 weeks ago)
+- [knauerleo/acx-mac80211-fritzwlan](https://github.com/knauerleo/acx-mac80211-fritzwlan) - acx-mac80211 ported to Linux 7.2 for the AVM FRITZ!WLAN USB Stick v1.1 (TI TNETW1450) - experimental (3 weeks ago)
 - [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (1 month ago)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (2 months ago)
