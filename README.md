@@ -22,8 +22,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (1 day ago)
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (1 day ago)
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (1 day ago)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
 - [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (2 days ago)
@@ -35,8 +35,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.55.2](https://github.com/renovatebot/renovate/releases/tag/45.55.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-anker-solix-exporter-0.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-anker-solix-exporter-0.1.0), today) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.56.1](https://github.com/renovatebot/renovate/releases/tag/45.56.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-google-health-exporter-0.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-google-health-exporter-0.1.0), today) - Prometheus community Helm charts
 - [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), 1 day ago) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
 - [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 2 days ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 2 days ago) - Collection of charts used in my projects
@@ -48,16 +48,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [fix: the first kubectl exec -it and endless loops in the terminal](https://github.com/jkroepke/tabernetes/pull/144) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: move the notes on nodes and image parts next to their code](https://github.com/jkroepke/tabernetes/pull/143) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: another thread compiles the hot code of the pods](https://github.com/jkroepke/tabernetes/pull/142) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: the real node in a tab is Ready after 1.3 instead of 7.7 s](https://github.com/jkroepke/tabernetes/pull/141) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: split AGENTS.md by directory](https://github.com/jkroepke/tabernetes/pull/140) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: up to eight CPU cores for pods with a CPU limit](https://github.com/jkroepke/tabernetes/pull/139) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [Fix crashes at the start of a program, tabfs for the images of a node, up to eight CPUs, less waste on busy computers](https://github.com/jkroepke/linux/pull/6) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
 - [chore: remove dead code and outdated notes](https://github.com/jkroepke/tabernetes/pull/138) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 - [feat: several CPU cores and 4 GB of memory for the real node in a tab](https://github.com/jkroepke/tabernetes/pull/137) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 - [feat: JIT code for the vector instructions of NumPy, image codecs, Java and Node.js](https://github.com/jkroepke/tabernetes/pull/136) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [wasm: several CPUs for the kernel of a node](https://github.com/jkroepke/linux/pull/5) on [jkroepke/linux](https://github.com/jkroepke/linux) (1 day ago)
-- [fix: npm package license is MIT AND GPL-2.0-only](https://github.com/jkroepke/tabernetes/pull/135) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [chore(theme): update LoveIt to master 8feff9e and drop Dart Sass](https://github.com/jkroepke/blog/pull/240) on [jkroepke/blog](https://github.com/jkroepke/blog) (1 day ago)
-- [fix: resolve the findings of the review](https://github.com/grafana-community/grafana-sidecar/pull/14) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (1 day ago)
-- [feat: faster CRC32 in pods](https://github.com/jkroepke/tabernetes/pull/134) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [feat: Kubernetes API, WebSockets and streams for the npm package](https://github.com/jkroepke/tabernetes/pull/133) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 
 #### ⭐ Recent Stars
 
