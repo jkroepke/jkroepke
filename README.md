@@ -24,10 +24,10 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (today)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
 - [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (3 days ago)
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (3 days ago)
 - [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (4 days ago)
@@ -35,29 +35,29 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.13.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.13.0), today) - Prometheus community Helm charts
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), today) - 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.59.1](https://github.com/renovatebot/renovate/releases/tag/45.59.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.13.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.13.1), today) - Prometheus community Helm charts
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.0.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.0.0), today) - Kubernetes in Webassembly.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.57.3](https://github.com/renovatebot/renovate/releases/tag/45.57.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), today) - Endpoint behind badges for GitHub Packages
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.5.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.5.0), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.57.1](https://github.com/zitadel/oidc/releases/tag/v3.57.1), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.5](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5), 1 day ago) - 
 - [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), 3 days ago) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
 - [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 4 days ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 4 days ago) - Collection of charts used in my projects
 
 #### 🔨 My recent Pull Requests
 
-- [feat: git clone in Tabernetes falls back to the backend too](https://github.com/jkroepke/blog/pull/247) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [feat: faster calls of library functions, and modules for all of a page](https://github.com/jkroepke/tabernetes/pull/246) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: lost pings and floods in the pod network](https://github.com/jkroepke/tabernetes/pull/245) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: Tabernetes v3.0.0, with images through Cloudflare](https://github.com/jkroepke/blog/pull/246) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [docs: archives for git clone came with 3.0](https://github.com/jkroepke/tabernetes/pull/244) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: git clone through the backend or a CORS proxy after the limit of GitHub](https://github.com/jkroepke/tabernetes/pull/243) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: name the constants of outgoing Outgoing, not Way](https://github.com/jkroepke/tabernetes/pull/242) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: a new icon for the browser extension](https://github.com/jkroepke/tabernetes/pull/241) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: a package of the browser extension for the store of Edge](https://github.com/jkroepke/tabernetes/pull/240) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: no uncaught error in Firefox when a cluster is destroyed while it starts](https://github.com/jkroepke/tabernetes/pull/239) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: the build survives a short fault of the Go module proxy](https://github.com/jkroepke/tabernetes/pull/267) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: PGO of the kernel and the CPU measured on the M4, the benchmark ends](https://github.com/jkroepke/tabernetes/pull/266) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: the check of git clone uses the token of the workflow](https://github.com/jkroepke/tabernetes/pull/265) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: a Deployment is not Available after a restart until its pods run again](https://github.com/jkroepke/tabernetes/pull/264) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: the fuzzer of the CPU has loops over arrays](https://github.com/jkroepke/tabernetes/pull/263) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: a profile-guided build of the CPU does not make pods faster](https://github.com/jkroepke/tabernetes/pull/262) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: why the nodes stay with iptables](https://github.com/jkroepke/tabernetes/pull/261) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: pod kernel without the dummy network driver](https://github.com/jkroepke/tabernetes/pull/260) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: the benchmark runs releases before v3 again](https://github.com/jkroepke/tabernetes/pull/259) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: pods on nodes with Docker and in browsers reach each other](https://github.com/jkroepke/tabernetes/pull/258) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 
 #### ⭐ Recent Stars
 
