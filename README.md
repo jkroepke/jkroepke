@@ -35,8 +35,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.11.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.2), today) - Prometheus community Helm charts
+- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), today) - Endpoint behind badges for GitHub Packages
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.5.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.5.0), 1 day ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.4](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.4), 1 day ago) - Prometheus community Helm charts
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v2.5.0](https://github.com/jkroepke/tabernetes/releases/tag/v2.5.0), 1 day ago) - Kubernetes in Webassembly.
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.57.1](https://github.com/zitadel/oidc/releases/tag/v3.57.1), 1 day ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.5](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5), 1 day ago) - 
@@ -44,20 +45,19 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), 3 days ago) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
 - [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 4 days ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
 - [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 4 days ago) - Collection of charts used in my projects
-- [jkroepke/kube-webhook-certgen](https://github.com/jkroepke/kube-webhook-certgen) ([v1.11.4](https://github.com/jkroepke/kube-webhook-certgen/releases/tag/v1.11.4), 4 days ago) - Tools to help with self signed cert generation for Kubernetes test environment (fork of ingress-nginx)
 
 #### 🔨 My recent Pull Requests
 
+- [feat: an idle node takes less CPU](https://github.com/jkroepke/tabernetes/pull/228) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: why the pod kernel stays at LLVM 20](https://github.com/jkroepke/tabernetes/pull/227) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: kubectl apply takes files of GitHub releases](https://github.com/jkroepke/tabernetes/pull/226) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: the benchmarks run in Safari](https://github.com/jkroepke/tabernetes/pull/225) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [docs: a CPU that looks for work before it sleeps was measured and dropped](https://github.com/jkroepke/tabernetes/pull/224) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [chore: fewer false alarms in the benchmarks, and their first release](https://github.com/jkroepke/tabernetes/pull/223) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [chore: numbers of the faster boot and of larger cache lines](https://github.com/jkroepke/tabernetes/pull/222) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [fix: hot loops no longer run at one of two speeds by chance](https://github.com/jkroepke/tabernetes/pull/221) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [feat: machines with several CPUs boot faster](https://github.com/jkroepke/tabernetes/pull/220) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 - [wasm: start the other CPUs side by side](https://github.com/jkroepke/linux/pull/27) on [jkroepke/linux](https://github.com/jkroepke/linux) (1 day ago)
-- [fix: a BPF tail call no longer stops the kernel of a node](https://github.com/jkroepke/tabernetes/pull/219) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [chore: a full run of bench takes about 15 minutes, not an hour](https://github.com/jkroepke/tabernetes/pull/218) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [bpf: keep the full stack of programs with tail calls](https://github.com/jkroepke/linux/pull/26) on [jkroepke/linux](https://github.com/jkroepke/linux) (1 day ago)
-- [feat: dmesg in a pod keeps the whole boot (7.3.11-tabernetes-wasm.17)](https://github.com/jkroepke/tabernetes/pull/217) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 
 #### ⭐ Recent Stars
 
