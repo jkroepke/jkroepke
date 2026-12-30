@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
+- [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) -  (today)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (2 days ago)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
 - [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (4 days ago)
-- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (5 days ago)
+- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
 - [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-redis-exporter-6.41.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-redis-exporter-6.41.1), today) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.0](https://github.com/renovatebot/renovate/releases/tag/45.60.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), today) - A Prometheus exporter that exposes Windows system and application metrics.
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.2.0), today) - Kubernetes in Webassembly.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.2](https://github.com/renovatebot/renovate/releases/tag/45.60.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.0), today) - Prometheus community Helm charts
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 1 day ago) - 
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.0.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.0.0), 1 day ago) - Kubernetes in Webassembly.
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), 1 day ago) - Endpoint behind badges for GitHub Packages
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.5.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.5.0), 2 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
 - [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.57.1](https://github.com/zitadel/oidc/releases/tag/v3.57.1), 2 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), 4 days ago) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
 - [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 5 days ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
-- [jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) ([amazon-eks-pod-identity-webhook-2.8.0](https://github.com/jkroepke/helm-charts/releases/tag/amazon-eks-pod-identity-webhook-2.8.0), 5 days ago) - Collection of charts used in my projects
 
 #### 🔨 My recent Pull Requests
 
-- [fix: a node that joins again does not log crictl errors every 10 s](https://github.com/jkroepke/tabernetes/pull/278) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: pods start sooner, kubectl parses its discovery cache once](https://github.com/jkroepke/tabernetes/pull/277) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: avatar in the Tabernetes header, name and avatar lead to the blog](https://github.com/jkroepke/blog/pull/249) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [feat: programs with a lot of code leave compiled code less often](https://github.com/jkroepke/tabernetes/pull/276) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: programs with several processes are faster in a node with one CPU](https://github.com/jkroepke/tabernetes/pull/275) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: servers under load measured, three ideas not kept](https://github.com/jkroepke/tabernetes/pull/274) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: programs with several processes are faster in pods](https://github.com/jkroepke/tabernetes/pull/273) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: a loop that goes on in the next page measured, and not kept](https://github.com/jkroepke/tabernetes/pull/272) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: nginx in a pod uses kernel TLS without a setting](https://github.com/jkroepke/tabernetes/pull/271) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: pods open their image layers without waiting for a write](https://github.com/jkroepke/tabernetes/pull/270) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: a node costs no more CPU after 12 hours](https://github.com/jkroepke/tabernetes/pull/288) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: set up CI and the community files like the other projects](https://github.com/grafana-community/grafana-sidecar/pull/16) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [feat: compiled pages of the pod CPU have less code](https://github.com/jkroepke/tabernetes/pull/287) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: pods that ended leave no zombie on a node](https://github.com/jkroepke/tabernetes/pull/286) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: the last changes before the last tab closes survive an update](https://github.com/jkroepke/tabernetes/pull/285) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: Tabernetes v3.2.0, with faster pods](https://github.com/jkroepke/blog/pull/251) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [docs: what less code in compiled pages gains](https://github.com/jkroepke/tabernetes/pull/284) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: threads that give back the same memory do not read old data](https://github.com/jkroepke/tabernetes/pull/283) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: keep working dashboards and send no credentials after a redirect](https://github.com/grafana-community/grafana-sidecar/pull/15) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [wasm: flush the TLB when two unmaps of a process overlap](https://github.com/jkroepke/linux/pull/30) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
 
 #### ⭐ Recent Stars
 
@@ -74,11 +74,11 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👯 Check out some of my recent followers
 
+- [elijahthis](https://github.com/elijahthis)
 - [magdielvillalonga-ops](https://github.com/magdielvillalonga-ops)
 - [Miladbr](https://github.com/Miladbr)
 - [blechschmidt](https://github.com/blechschmidt)
 - [fabian-schmitt](https://github.com/fabian-schmitt)
-- [lalet](https://github.com/lalet)
 
 #### 📜 Historical projects
 - [jkroepke/2Moons](https://github.com/jkroepke/2Moons) - First coding project. A browser game engine written in PHP
