@@ -10,9 +10,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🌱 My current projects
 - [⭐️ 2050 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 538 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 537 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
-- [⭐️ 186 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
+- [⭐️ 187 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
 - [⭐️ 13 - jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Helm charts used for my [homelab](https://github.com/jkroepke/homelab) projects.
 
@@ -23,9 +23,9 @@ I like the challenge of code somewhat in a programming language without knowing 
 #### 👷 Check out what I'm currently working on
 
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (2 days ago)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
 - [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
@@ -35,8 +35,8 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-redis-exporter-6.41.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-redis-exporter-6.41.1), today) - Prometheus community Helm charts
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.0](https://github.com/renovatebot/renovate/releases/tag/45.60.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-redis-exporter-6.41.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-redis-exporter-6.41.0), today) - Prometheus community Helm charts
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 1 day ago) - 
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.0.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.0.0), 1 day ago) - Kubernetes in Webassembly.
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), 1 day ago) - Endpoint behind badges for GitHub Packages
@@ -48,16 +48,16 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [fix: a node that joins again does not log crictl errors every 10 s](https://github.com/jkroepke/tabernetes/pull/278) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: pods start sooner, kubectl parses its discovery cache once](https://github.com/jkroepke/tabernetes/pull/277) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: avatar in the Tabernetes header, name and avatar lead to the blog](https://github.com/jkroepke/blog/pull/249) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat: programs with a lot of code leave compiled code less often](https://github.com/jkroepke/tabernetes/pull/276) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: programs with several processes are faster in a node with one CPU](https://github.com/jkroepke/tabernetes/pull/275) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore: servers under load measured, three ideas not kept](https://github.com/jkroepke/tabernetes/pull/274) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: programs with several processes are faster in pods](https://github.com/jkroepke/tabernetes/pull/273) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [chore: a loop that goes on in the next page measured, and not kept](https://github.com/jkroepke/tabernetes/pull/272) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [feat: nginx in a pod uses kernel TLS without a setting](https://github.com/jkroepke/tabernetes/pull/271) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [fix: pods open their image layers without waiting for a write](https://github.com/jkroepke/tabernetes/pull/270) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: the CPU fuzzer runs every joined step of the interpreter](https://github.com/jkroepke/tabernetes/pull/269) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: faster HTTPS with kernel TLS and Web Crypto](https://github.com/jkroepke/tabernetes/pull/268) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [crypto: AES-GCM by Web Crypto, and kernel TLS](https://github.com/jkroepke/linux/pull/29) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
-- [chore: the build survives a short fault of the Go module proxy](https://github.com/jkroepke/tabernetes/pull/267) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [chore: PGO of the kernel and the CPU measured on the M4, the benchmark ends](https://github.com/jkroepke/tabernetes/pull/266) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [chore: the check of git clone uses the token of the workflow](https://github.com/jkroepke/tabernetes/pull/265) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [fix: a Deployment is not Available after a restart until its pods run again](https://github.com/jkroepke/tabernetes/pull/264) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 
 #### ⭐ Recent Stars
 
