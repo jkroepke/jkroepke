@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
-- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
+- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (today)
+- [jkroepke/renovate-config](https://github.com/jkroepke/renovate-config) - Shareable Config Presets for renovate (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
 - [jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider for running commands on private AKS clusters without reach them (today)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
-- [jkroepke/renovate-config](https://github.com/jkroepke/renovate-config) - Shareable Config Presets for renovate (today)
-- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (today)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) - Github Action for installing vals (https://github.com/helmfile/vals) (today)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
 - [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
-- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) - Github Action for installing vals (https://github.com/getsops/sops) (today)
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli) (today)
 - [jkroepke/helm-release-size-analyzer](https://github.com/jkroepke/helm-release-size-analyzer) - A cluster-free CLI that measures the exact decoded Helm release Secret size and breaks it down by top-level property. (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.129](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.129), today) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.4](https://github.com/renovatebot/renovate/releases/tag/45.60.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.1), today) - Prometheus community Helm charts
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.138](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.138), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.130](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.130), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.99](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.99), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.7](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.7), 1 day ago) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
 - [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) ([v0.2.0](https://github.com/grafana-community/grafana-sidecar/releases/tag/v0.2.0), 1 day ago) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.3), 1 day ago) - Prometheus community Helm charts
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.3](https://github.com/renovatebot/renovate/releases/tag/45.60.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), 1 day ago) - A Prometheus exporter that exposes Windows system and application metrics.
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.2.0), 1 day ago) - Kubernetes in Webassembly.
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 2 days ago) - 
-- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), 2 days ago) - Endpoint behind badges for GitHub Packages
 
 #### 🔨 My recent Pull Requests
 
+- [chore(deps): update LoveIt to master a8b9966](https://github.com/jkroepke/blog/pull/252) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
+- [feat: the first kubectl of a visit answers sooner](https://github.com/jkroepke/tabernetes/pull/302) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: two dropped ideas for faster calls between compiled pages](https://github.com/jkroepke/tabernetes/pull/301) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: compiled pages are joined by what ran in them](https://github.com/jkroepke/tabernetes/pull/300) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: PersistentVolumeClaims on the nodes of join --here](https://github.com/jkroepke/tabernetes/pull/299) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 - [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/containers-common/pull/7) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
 - [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/aardvark-dns/pull/9) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
 - [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/netavark/pull/9) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
 - [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/podman/pull/70) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
 - [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/buildah/pull/72) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
-- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/skopeo/pull/75) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (today)
-- [chore(ci): let the fail job catch every unsuccessful job](https://github.com/grafana-community/grafana-sidecar/pull/23) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [chore: one check that fails when any job of CI did not succeed](https://github.com/jkroepke/tabernetes/pull/298) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore(ci): let the fail job catch every unsuccessful job](https://github.com/jkroepke/helm-secrets/pull/964) on [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) (today)
-- [chore(ci): let the fail job catch every unsuccessful job](https://github.com/jkroepke/release-pkg-index/pull/25) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
 
 #### ⭐ Recent Stars
 
