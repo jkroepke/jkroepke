@@ -1,0 +1,3 @@
+[codespell]
+# AKS: Azure Kubernetes Service, from repository descriptions in the generated README.md
+ignore-words-list = aks
