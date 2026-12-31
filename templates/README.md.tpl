@@ -15,6 +15,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [{{with repo "jkroepke" "access-log-exporter"}}⭐️ {{.Stargazers}}{{end}} - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [{{with repo "jkroepke" "terraform-provider-azureakscommand"}}⭐️ {{.Stargazers}}{{end}} - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
 - [{{with repo "jkroepke" "helm-charts"}}⭐️ {{.Stargazers}}{{end}} - jkroepke/helm-charts](https://github.com/jkroepke/helm-charts) - Helm charts used for my [homelab](https://github.com/jkroepke/homelab) projects.
+- [{{with repo "jkroepke" "tabernetes"}}⭐️ {{.Stargazers}}{{end}} - jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - A real Kubernetes control plane in a browser tab, compiled to WebAssembly. Every tab is a node. [Try it out](https://jkroepke.de/tabernetes/)!
 
 #### ❤️ Sponsors
 {{range sponsors 5}}
