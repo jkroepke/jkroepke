@@ -22,42 +22,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
-- [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
-- [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) -  (today)
-- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (2 days ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (2 days ago)
-- [jkroepke/okf-crossplane-v2](https://github.com/jkroepke/okf-crossplane-v2) - LLM-wiki in OKF (Open Knowledge Format) for Crossplane v2 (4 days ago)
-- [podman-container-tools-community/distribution](https://github.com/podman-container-tools-community/distribution) - Community maintained APT and RPM repositories for skopeo, buildah and podman (4 days ago)
-- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (5 days ago)
+- [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) - Community maintained binary distribution of podman-container-tools/buildah (today)
+- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
+- [jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider for running commands on private AKS clusters without reach them (today)
+- [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) - Community maintained binary distribution of podman-container-tools/podman (today)
+- [jkroepke/renovate-config](https://github.com/jkroepke/renovate-config) - Shareable Config Presets for renovate (today)
+- [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) - GitHub Action that turns your GitHub release assets into signed APT, DNF/YUM, zypper and APK repositories, served from GitHub Pages without copying the packages. (today)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) - Github Action for installing vals (https://github.com/getsops/sops) (today)
+- [jkroepke/helm-release-size-analyzer](https://github.com/jkroepke/helm-release-size-analyzer) - A cluster-free CLI that measures the exact decoded Helm release Secret size and breaks it down by top-level property. (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), today) - A Prometheus exporter that exposes Windows system and application metrics.
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.2.0), today) - Kubernetes in Webassembly.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.2](https://github.com/renovatebot/renovate/releases/tag/45.60.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.0), today) - Prometheus community Helm charts
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 1 day ago) - 
-- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), 1 day ago) - Endpoint behind badges for GitHub Packages
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) ([v2.5.0](https://github.com/jkroepke/openvpn-auth-oauth2/releases/tag/v2.5.0), 2 days ago) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows
-- [zitadel/oidc](https://github.com/zitadel/oidc) ([v3.57.1](https://github.com/zitadel/oidc/releases/tag/v3.57.1), 2 days ago) - Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [thanos-io/thanos](https://github.com/thanos-io/thanos) ([v0.43.0-rc.0](https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0), 4 days ago) - Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.
-- [timo-reymann/gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) ([v3.0.2](https://github.com/timo-reymann/gitlab-ci-verify/releases/tag/v3.0.2), 5 days ago) - Validate and lint your gitlab ci files using ShellCheck, the Gitlab API, curated checks or even build your own checks
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.129](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.129), today) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.99](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.99), today) - Github Action for installing vals (https://github.com/getsops/sops)
+- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.7](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.7), 1 day ago) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
+- [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) ([v0.2.0](https://github.com/grafana-community/grafana-sidecar/releases/tag/v0.2.0), 1 day ago) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.3), 1 day ago) - Prometheus community Helm charts
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.3](https://github.com/renovatebot/renovate/releases/tag/45.60.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), 1 day ago) - A Prometheus exporter that exposes Windows system and application metrics.
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.2.0), 1 day ago) - Kubernetes in Webassembly.
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 2 days ago) - 
+- [ipitio/backage](https://github.com/ipitio/backage) ([v2026.12.2](https://github.com/ipitio/backage/releases/tag/v2026.12.2), 2 days ago) - Endpoint behind badges for GitHub Packages
 
 #### 🔨 My recent Pull Requests
 
-- [docs: a node costs no more CPU after 12 hours](https://github.com/jkroepke/tabernetes/pull/288) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [chore: set up CI and the community files like the other projects](https://github.com/grafana-community/grafana-sidecar/pull/16) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [feat: compiled pages of the pod CPU have less code](https://github.com/jkroepke/tabernetes/pull/287) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: pods that ended leave no zombie on a node](https://github.com/jkroepke/tabernetes/pull/286) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: the last changes before the last tab closes survive an update](https://github.com/jkroepke/tabernetes/pull/285) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: Tabernetes v3.2.0, with faster pods](https://github.com/jkroepke/blog/pull/251) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [docs: what less code in compiled pages gains](https://github.com/jkroepke/tabernetes/pull/284) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: threads that give back the same memory do not read old data](https://github.com/jkroepke/tabernetes/pull/283) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [fix: keep working dashboards and send no credentials after a redirect](https://github.com/grafana-community/grafana-sidecar/pull/15) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
-- [wasm: flush the TLB when two unmaps of a process overlap](https://github.com/jkroepke/linux/pull/30) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
+- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/containers-common/pull/7) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
+- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/aardvark-dns/pull/9) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
+- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/netavark/pull/9) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
+- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/podman/pull/70) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
+- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/buildah/pull/72) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
+- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/skopeo/pull/75) on [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) (today)
+- [chore(ci): let the fail job catch every unsuccessful job](https://github.com/grafana-community/grafana-sidecar/pull/23) on [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) (today)
+- [chore: one check that fails when any job of CI did not succeed](https://github.com/jkroepke/tabernetes/pull/298) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [chore(ci): let the fail job catch every unsuccessful job](https://github.com/jkroepke/helm-secrets/pull/964) on [jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) (today)
+- [chore(ci): let the fail job catch every unsuccessful job](https://github.com/jkroepke/release-pkg-index/pull/25) on [jkroepke/release-pkg-index](https://github.com/jkroepke/release-pkg-index) (today)
 
 #### ⭐ Recent Stars
 
@@ -65,7 +65,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [alex47exe/gse_fork](https://github.com/alex47exe/gse_fork) - Improved fork of https://github.com/Detanup01/gbe_fork for Goldberg Steam Emulator, originally developed by Mr_Goldberg - https://gitlab.com/Mr_Goldberg/goldberg_emulator (1 month ago)
 - [podman-container-tools-community/skopeo](https://github.com/podman-container-tools-community/skopeo) - Community maintained binary distribution of podman-container-tools/skopeo (1 month ago)
 - [jkroepke/msi-builder](https://github.com/jkroepke/msi-builder) - msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is written in pure Go and runs on Linux, macOS and Windows (2 months ago)
-- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (2 months ago)
+- [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) - Web/CLI testing wallet for the EUDI ecosystem. No phone required. (3 months ago)
 - [cloudx-io/setup-go](https://github.com/cloudx-io/setup-go) - setup-go with job-isolated caches for high parallelism and high hit rates (3 months ago)
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. (4 months ago)
 - [tgoodwin/kamera](https://github.com/tgoodwin/kamera) - kamera is a simulation toolkit for observing, analyzing, and verifying the behavior of Kubernetes control planes. (5 months ago)
