@@ -9,8 +9,9 @@ In my free time, I'm going to support and maintain opensource projects. I have a
 I like the challenge of code somewhat in a programming language without knowing how to do it exactly correctly. That's one of the reasons why my projects are written in different languages.
 
 #### 🌱 My current projects
+- [⭐️ 11 - jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - A real Kubernetes control plane in a browser tab, compiled to WebAssembly. Every tab is a node. [Try it out](https://jkroepke.de/tabernetes/)!
 - [⭐️ 2050 - jkroepke/helm-secrets](https://github.com/jkroepke/helm-secrets) - I love the deployment via helm. The original helm-secrets project was discontinued. I started a fork and I learn how bash unit tests work!
-- [⭐️ 537 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
+- [⭐️ 538 - jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - OpenVPN with OIDC Authentication. Replaces  [jkroepke/openvpn-auth-azure-ad](https://github.com/jkroepke/openvpn-auth-azure-ad) 
 - [⭐️ 86 - jkroepke/lens-extension-certificate-info](https://github.com/jkroepke/lens-extension-certificate-info) - Lens Extension to see details of a certificate inside a secret.
 - [⭐️ 187 - jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs through the syslog protocol and converts them into metrics.
 - [⭐️ 5 - jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider which allows running commands inside private Azure Kubernetes Service without direct connection.
@@ -22,42 +23,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
-- [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) - Config-only containers-common package (containers.conf, registries, policy, storage defaults) for Podman 6 on Ubuntu 24.04/26.04 and Debian 12/13 (today)
-- [jkroepke/renovate-config](https://github.com/jkroepke/renovate-config) - Shareable Config Presets for renovate (today)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) - Github Action for installing vals (https://github.com/helmfile/vals) (today)
+- [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) -  (today)
 - [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (today)
 - [jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider for running commands on private AKS clusters without reach them (today)
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) - Github Action for installing vals (https://github.com/helmfile/vals) (today)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (today)
-- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli) (today)
-- [jkroepke/helm-release-size-analyzer](https://github.com/jkroepke/helm-release-size-analyzer) - A cluster-free CLI that measures the exact decoded Helm release Secret size and breaks it down by top-level property. (today)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (today)
+- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.4](https://github.com/renovatebot/renovate/releases/tag/45.60.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.131](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.131), today) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.3.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.3.0), today) - Kubernetes in Webassembly.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.5](https://github.com/renovatebot/renovate/releases/tag/45.60.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.1), today) - Prometheus community Helm charts
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.138](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.138), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.130](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.130), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.99](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.99), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.7](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.7), 1 day ago) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
 - [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) ([v0.2.0](https://github.com/grafana-community/grafana-sidecar/releases/tag/v0.2.0), 1 day ago) - 
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), 1 day ago) - A Prometheus exporter that exposes Windows system and application metrics.
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.2.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.2.0), 1 day ago) - Kubernetes in Webassembly.
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 2 days ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [chore(deps): update LoveIt to master a8b9966](https://github.com/jkroepke/blog/pull/252) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
-- [feat: the first kubectl of a visit answers sooner](https://github.com/jkroepke/tabernetes/pull/302) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [docs: two dropped ideas for faster calls between compiled pages](https://github.com/jkroepke/tabernetes/pull/301) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: compiled pages are joined by what ran in them](https://github.com/jkroepke/tabernetes/pull/300) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [feat: PersistentVolumeClaims on the nodes of join --here](https://github.com/jkroepke/tabernetes/pull/299) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
-- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/containers-common/pull/7) on [podman-container-tools-community/containers-common](https://github.com/podman-container-tools-community/containers-common) (today)
-- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/aardvark-dns/pull/9) on [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) (today)
-- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/netavark/pull/9) on [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) (today)
-- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/podman/pull/70) on [podman-container-tools-community/podman](https://github.com/podman-container-tools-community/podman) (today)
-- [Let the fail job catch every unsuccessful job](https://github.com/podman-container-tools-community/buildah/pull/72) on [podman-container-tools-community/buildah](https://github.com/podman-container-tools-community/buildah) (today)
+- [chore(ci): release automatically from main](https://github.com/jkroepke/helm-release-size-analyzer/pull/24) on [jkroepke/helm-release-size-analyzer](https://github.com/jkroepke/helm-release-size-analyzer) (today)
+- [fix: pods with volumes start without fixed waits, a reload costs less CPU](https://github.com/jkroepke/tabernetes/pull/309) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [docs: six dropped ideas for joined pages and address checks](https://github.com/jkroepke/tabernetes/pull/308) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: let nodes of join --here ask the next image mirror](https://github.com/jkroepke/tabernetes/pull/307) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: one local-path-provisioner works for all Docker nodes](https://github.com/jkroepke/tabernetes/pull/306) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [[CI] Remove the GitHub App from the Renovate workflows](https://github.com/grafana-community/helm-charts/pull/1154) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (today)
+- [[CI] Use GITHUB_TOKEN for the Renovate hook commit](https://github.com/prometheus-community/helm-charts/pull/7830) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
+- [chore(ci): approve the runs for the Renovate hook commit](https://github.com/jkroepke/setup-stackit-cli/pull/383) on [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) (today)
+- [chore(ci): approve the runs for the Renovate hook commit](https://github.com/jkroepke/setup-sops/pull/348) on [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) (today)
+- [chore: revert vals to v0.53.0](https://github.com/jkroepke/setup-vals/pull/472) on [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) (today)
 
 #### ⭐ Recent Stars
 
