@@ -23,42 +23,42 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 👷 Check out what I'm currently working on
 
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (today)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) - Github Action for installing vals (https://github.com/helmfile/vals) (1 day ago)
-- [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) -  (1 day ago)
-- [jkroepke/openvpn-auth-oauth2](https://github.com/jkroepke/openvpn-auth-oauth2) - openvpn-auth-oauth2 is a plugin/management interface client for OpenVPN server to handle an OIDC based single sign-on (SSO) auth flows (1 day ago)
+- [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) - Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme (1 day ago)
 - [jkroepke/terraform-provider-azureakscommand](https://github.com/jkroepke/terraform-provider-azureakscommand) - Terraform provider for running commands on private AKS clusters without reach them (1 day ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
 - [jkroepke/blog](https://github.com/jkroepke/blog) - My personal blog (1 day ago)
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) - Kubernetes in Webassembly. (1 day ago)
+- [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) - A Prometheus exporter that exposes Windows system and application metrics. (1 day ago)
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli) (1 day ago)
-- [podman-container-tools-community/aardvark-dns](https://github.com/podman-container-tools-community/aardvark-dns) - Community-maintained static (musl) builds and deb/rpm packages of aardvark-dns for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
-- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics. (1 day ago)
+- [podman-container-tools-community/netavark](https://github.com/podman-container-tools-community/netavark) - Community-maintained static (musl) builds and deb/rpm packages of netavark for Podman 6 on Ubuntu 24.04/26.04, Debian 12/13 and EL9 (1 day ago)
+- [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) - Github Action for installing vals (https://github.com/getsops/sops) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), today) - Prometheus community Helm charts
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.140](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.140), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.4.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.4.0), today) - Kubernetes in Webassembly.
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.61.0](https://github.com/renovatebot/renovate/releases/tag/45.61.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.139](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.139), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.132](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.132), today) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.8](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.8), today) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.100](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.100), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2027.1.0](https://github.com/ipitio/backage/releases/tag/v2027.1.0), today) - Endpoint behind badges for GitHub Packages
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-97.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-97.3.1), 1 day ago) - Prometheus community Helm charts
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.3.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.3.0), 1 day ago) - Kubernetes in Webassembly.
 - [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) ([v0.2.0](https://github.com/grafana-community/grafana-sidecar/releases/tag/v0.2.0), 2 days ago) - 
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), 2 days ago) - A Prometheus exporter that exposes Windows system and application metrics.
 
 #### 🔨 My recent Pull Requests
 
-- [fix(update): omit success times that were never set, record COM calls in tests](https://github.com/prometheus-community/windows_exporter/pull/2995) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
-- [feat: a node in the tab starts with less CPU time](https://github.com/jkroepke/tabernetes/pull/310) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [docs: list protocol specifications per collector in AGENTS.md](https://github.com/prometheus-community/windows_exporter/pull/2994) on [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) (1 day ago)
-- [chore(ci): release automatically from main](https://github.com/jkroepke/helm-release-size-analyzer/pull/24) on [jkroepke/helm-release-size-analyzer](https://github.com/jkroepke/helm-release-size-analyzer) (1 day ago)
-- [fix: pods with volumes start without fixed waits, a reload costs less CPU](https://github.com/jkroepke/tabernetes/pull/309) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [docs: six dropped ideas for joined pages and address checks](https://github.com/jkroepke/tabernetes/pull/308) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [feat: let nodes of join --here ask the next image mirror](https://github.com/jkroepke/tabernetes/pull/307) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [fix: one local-path-provisioner works for all Docker nodes](https://github.com/jkroepke/tabernetes/pull/306) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [[CI] Remove the GitHub App from the Renovate workflows](https://github.com/grafana-community/helm-charts/pull/1154) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
-- [[CI] Use GITHUB_TOKEN for the Renovate hook commit](https://github.com/prometheus-community/helm-charts/pull/7830) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
+- [fix: a blinking cursor does not draw the page 60 times per second](https://github.com/jkroepke/tabernetes/pull/320) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: a program on several CPUs starts others about 15 % faster](https://github.com/jkroepke/tabernetes/pull/319) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [sched: wasm: a new task stays on its CPU while its parent may wait for it](https://github.com/jkroepke/linux/pull/31) on [jkroepke/linux](https://github.com/jkroepke/linux) (today)
+- [docs: faster JSON strings in the control plane were dropped](https://github.com/jkroepke/tabernetes/pull/317) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: less waiting for pods with 1 GiB, kubectl cp and the node image](https://github.com/jkroepke/tabernetes/pull/316) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: a return visit and the first one after an update start sooner](https://github.com/jkroepke/tabernetes/pull/315) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: kubectl delete, wait and logs -f, namespaces and Jobs without fixed waits](https://github.com/jkroepke/tabernetes/pull/314) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: no fixed waits in the proxy, a reset and the tab node](https://github.com/jkroepke/tabernetes/pull/313) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [fix: probes keep the times of the kubelet, pods and load balancers start without fixed waits](https://github.com/jkroepke/tabernetes/pull/312) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
+- [feat: the first volume of a page needs no wait](https://github.com/jkroepke/tabernetes/pull/311) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (today)
 
 #### ⭐ Recent Stars
 
