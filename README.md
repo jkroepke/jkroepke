@@ -36,14 +36,14 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.61.0](https://github.com/renovatebot/renovate/releases/tag/45.61.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.139](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.139), today) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
+- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.132](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.132), today) - Github Action for installing vals (https://github.com/helmfile/vals)
+- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.8](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.8), today) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.100](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.100), today) - Github Action for installing vals (https://github.com/getsops/sops)
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2027.1.0](https://github.com/ipitio/backage/releases/tag/v2027.1.0), today) - Endpoint behind badges for GitHub Packages
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.8](https://github.com/renovatebot/renovate/releases/tag/45.60.8), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-97.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-97.3.1), 1 day ago) - Prometheus community Helm charts
-- [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.131](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.131), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.3.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.3.0), 1 day ago) - Kubernetes in Webassembly.
-- [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.138](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.138), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
-- [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.7](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.7), 2 days ago) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
 - [grafana-community/grafana-sidecar](https://github.com/grafana-community/grafana-sidecar) ([v0.2.0](https://github.com/grafana-community/grafana-sidecar/releases/tag/v0.2.0), 2 days ago) - 
 - [prometheus-community/windows_exporter](https://github.com/prometheus-community/windows_exporter) ([v0.32.3](https://github.com/prometheus-community/windows_exporter/releases/tag/v0.32.3), 2 days ago) - A Prometheus exporter that exposes Windows system and application metrics.
 
