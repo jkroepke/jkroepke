@@ -49,6 +49,7 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔨 My recent Pull Requests
 
+- [feat: Tabernetes v3.4.1, with less CPU time when idle](https://github.com/jkroepke/blog/pull/257) on [jkroepke/blog](https://github.com/jkroepke/blog) (today)
 - [fix: an idle node of join --here takes 12 % less CPU](https://github.com/jkroepke/tabernetes/pull/324) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 - [fix: the cursor of the terminal does not blink, so an idle page draws nothing](https://github.com/jkroepke/tabernetes/pull/323) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 - [wasm: a quiet machine gathers its tasks on one CPU](https://github.com/jkroepke/linux/pull/32) on [jkroepke/linux](https://github.com/jkroepke/linux) (1 day ago)
@@ -58,7 +59,6 @@ I like the challenge of code somewhat in a programming language without knowing 
 - [sched: wasm: a new task stays on its CPU while its parent may wait for it](https://github.com/jkroepke/linux/pull/31) on [jkroepke/linux](https://github.com/jkroepke/linux) (1 day ago)
 - [docs: faster JSON strings in the control plane were dropped](https://github.com/jkroepke/tabernetes/pull/317) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 - [fix: less waiting for pods with 1 GiB, kubectl cp and the node image](https://github.com/jkroepke/tabernetes/pull/316) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
-- [fix: a return visit and the first one after an update start sooner](https://github.com/jkroepke/tabernetes/pull/315) on [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) (1 day ago)
 
 #### ⭐ Recent Stars
 
