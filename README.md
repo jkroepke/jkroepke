@@ -36,11 +36,11 @@ I like the challenge of code somewhat in a programming language without knowing 
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.61.2](https://github.com/renovatebot/renovate/releases/tag/45.61.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.4.1](https://github.com/jkroepke/tabernetes/releases/tag/v3.4.1), today) - Kubernetes in Webassembly.
 - [jkroepke/setup-vals](https://github.com/jkroepke/setup-vals) ([v1.5.133](https://github.com/jkroepke/setup-vals/releases/tag/v1.5.133), 1 day ago) - Github Action for installing vals (https://github.com/helmfile/vals)
 - [jkroepke/setup-stackit-cli](https://github.com/jkroepke/setup-stackit-cli) ([v1.2.141](https://github.com/jkroepke/setup-stackit-cli/releases/tag/v1.2.141), 1 day ago) - Github Action for installing stackit-cli (https://github.com/stackitcloud/stackit-cli)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), 1 day ago) - Prometheus community Helm charts
-- [jkroepke/tabernetes](https://github.com/jkroepke/tabernetes) ([v3.4.0](https://github.com/jkroepke/tabernetes/releases/tag/v3.4.0), 1 day ago) - Kubernetes in Webassembly.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.61.0](https://github.com/renovatebot/renovate/releases/tag/45.61.0), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jkroepke/access-log-exporter](https://github.com/jkroepke/access-log-exporter) ([v1.0.8](https://github.com/jkroepke/access-log-exporter/releases/tag/v1.0.8), 1 day ago) - A Prometheus exporter that receives access logs from nginx through the syslog protocol and converts them into metrics.
 - [jkroepke/setup-sops](https://github.com/jkroepke/setup-sops) ([v1.5.100](https://github.com/jkroepke/setup-sops/releases/tag/v1.5.100), 1 day ago) - Github Action for installing vals (https://github.com/getsops/sops)
 - [ipitio/backage](https://github.com/ipitio/backage) ([v2027.1.0](https://github.com/ipitio/backage/releases/tag/v2027.1.0), 1 day ago) - Endpoint behind badges for GitHub Packages
